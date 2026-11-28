@@ -150,7 +150,8 @@ http://neopneojh.top:8080/live/5041729235567191/h7z3irwyqrz4/25128.m3u8
               
 #EXTINF:-1 tvg-id="ext" tvg-name="LIGA HYPERMOTION" tvg-logo="https://marchukan.com/wp-content/uploads/2018/02/ACE-logo.png" group-title="FUTBOL",LIGA HYPERMOTION (ACE)
 acestream://9b252f58fa062ad479621045565072fa2c5cedf5 
-     
+#EXTINF:-1 tvg-logo="https://marchukan.com/wp-content/uploads/2018/02/ACE-logo.png" tvg-id="LaLiga TV Hypermotion HD" group-title="FUTBOL",LIGA HYPERMOTION (ACE)
+acestream://1b67f6ee79e186ef13733e9e7a6d30aae1f7ed55     
      
      
 #EXTINF:-1 tvg-id="ext" tvg-name="LIGA HYPERMOTION 2" tvg-logo="http://cdn.logos.noaccesss.me/logo/MOVISTAR/1_0_1_75FA_408_1_C00000_0_0_0.png" group-title="FUTBOL",LIGA HYPERMOTION 2
@@ -163,8 +164,14 @@ http://vod.supremetv.live:80/play/live.php?mac=00:1A:79:A8:4F:12&stream=2078955&
 #EXTINF:-1 tvg-id="ext" tvg-name="LIGA HYPERMOTION 2" tvg-logo="http://cdn.logos.noaccesss.me/logo/MOVISTAR/1_0_1_75FA_408_1_C00000_0_0_0.png" group-title="FUTBOL",LIGA HYPERMOTION 2 (VPN)
 http://neopneojh.top:8080/live/5041729235567191/h7z3irwyqrz4/25953.m3u8 
         
-#EXTINF:-1 tvg-id="ext" tvg-name="LIGA HYPERMOTION 2" tvg-logo="https://marchukan.com/wp-content/uploads/2018/02/ACE-logo.png" group-title="FUTBOL",LIGA HYPERMOTION 2 (ACE)
-acestream://709075831bf5c41ed0a20dfbd640aab6c28971f8 
+
+#EXTINF:-1 tvg-logo="https://marchukan.com/wp-content/uploads/2018/02/ACE-logo.png" tvg-id="LaLiga TV Hypermotion 2" group-title="FUTBOL",LIGA HYPERMOTION 2 (ACE)
+acestream://05c7288c220501d14598ff4f31f54e0195b1a3bc
+#EXTINF:-1 tvg-logo="https://marchukan.com/wp-content/uploads/2018/02/ACE-logo.png" tvg-id="LaLiga TV Hypermotion 2" group-title="FUTBOL",LIGA HYPERMOTION 2 (ACE)
+acestream://a794108ea5f110aa307ccf3cbb95140098153fef
+#EXTINF:-1 tvg-logo="https://marchukan.com/wp-content/uploads/2018/02/ACE-logo.png" tvg-id="LaLiga TV Hypermotion 2" group-title="FUTBOL",LIGA HYPERMOTION 2 (ACE)
+acestream://441a6953651f798070747d65be31aaeb53d1f185
+
      
        
 #EXTINF:-1 tvg-id="ext" tvg-name="LIGA HYPERMOTION 3" tvg-logo="http://cdn.logos.noaccesss.me/logo/MOVISTAR/1_0_1_7606_408_1_C00000_0_0_0.png" group-title="FUTBOL",LIGA HYPERMOTION 3
@@ -177,6 +184,8 @@ http://vod.supremetv.live:80/play/live.php?mac=00:1A:79:A8:4F:12&stream=2078956&
 #EXTINF:-1 tvg-id="ext" tvg-name="LIGA HYPERMOTION 3" tvg-logo="http://cdn.logos.noaccesss.me/logo/MOVISTAR/1_0_1_7606_408_1_C00000_0_0_0.png" group-title="FUTBOL",LIGA HYPERMOTION 3 (VPN)
 http://neopneojh.top:8080/live/5041729235567191/h7z3irwyqrz4/25954.m3u8 
      
+#EXTINF:-1 tvg-logo="https://marchukan.com/wp-content/uploads/2018/02/ACE-logo.png" tvg-id="LaLiga TV Hypermotion 3" group-title="FUTBOL",LIGA HYPERMOTION 3 (ACE)
+acestream://1d49acef8090fa3bb4c49db7a1da4f7bb5e49667
 
 #EXTINF:-1 tvg-id="ext" tvg-name="M+ LCAMPEONES HD" tvg-logo="http://cdn.logos.noaccesss.me/logo/MOVISTAR/1_0_19_78B4_3EC_1_C00000_0_0_0.png" group-title="FUTBOL",M+ Liga de Campeones
 http://cb13d0a1c0d4b24e22dfe0f9fe95eb52.spadas.dabamen.lol:25461/live/Ksx5xIBZZL/966622961926/445.m3u8
