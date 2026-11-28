@@ -104,9 +104,10 @@ acestream://cb6410a6355a645cfc6f6f5a7c7d71298fcbc2c5
 
 
 #EXTINF:-1 tvg-logo="https://vader-prod.s3.amazonaws.com/1772006365-dazn-motogp-699eaba85423e.jpg" tvg-id="" group-title="DAZN", DAZN MOTOGP
-acestream://002ebb242685b729fd1235fc24c93110593343a6
-#EXTINF:-1 tvg-logo="https://vader-prod.s3.amazonaws.com/1772006365-dazn-motogp-699eaba85423e.jpg" tvg-id="" group-title="DAZN", DAZN MOTOGP
-acestream://60722ef6ae212394527f96c61e95cad3ddac1b91
+acestream://218137b5dc6bb17ec3df65019225ceb7ddeb37e6     
+     
+#EXTINF:-1 tvg-id="ext" tvg-name="DAZN MOTOGP" tvg-logo="https://marchukan.com/wp-content/uploads/2018/02/ACE-logo.png" group-title="DAZN",DAZN MOTOGP (ACE)
+acestream://67432c0f35d043614507ffedf8200380ee428ffd   
 
 
 #EXTINF:-1 tvg-logo="https://i.ibb.co/2Ndmtbp/f1.png" tvg-id="DAZN F1 HD" group-title="DAZN", DAZN F1 4K --> NEW ERA
