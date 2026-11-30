@@ -823,7 +823,8 @@ http://neopneojh.top:8080/live/5041729235567191/h7z3irwyqrz4/5625.m3u8
 acestream://44828a7580cd99fcb36245c327889c47f34b457f   
 
 
-  
+#EXTINF:-1 tvg-id="ext" tvg-name="LA SEPTIMA" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/La_S%C3%A9ptima.svg/1280px-La_S%C3%A9ptima.svg.png" group-title="TDT",LA SEPTIMA
+http://5213b9f1d32fd6c567c09e04c29a2887.spadas.dabamen.lol:25461/live/Ksx5xIBZZL/966622961926/26046.m3u8   
 
   
 #EXTINF:-1 tvg-id="Energy.es" tvg-name="ENERGY" tvg-logo="https://docdog.top/logo/countries/spain/movistar/Energy.png" group-title="TDT",ENERGY
