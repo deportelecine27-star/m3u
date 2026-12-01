@@ -92,7 +92,7 @@ acestream://b8eb9c9868d487402569bba2d97a8af113d033fe
 #EXTINF:-1 tvg-id="ext" tvg-name="M+ LaLiga 3" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/M%2B%20LaLiga%20TV%203.png" group-title="FUTBOL",M+ LaLiga 3
 http://5213b9f1d32fd6c567c09e04c29a2887.spadas.dabamen.lol:25461/live/Ksx5xIBZZL/966622961926/30605.m3u8  
 #EXTINF:-1 tvg-id="ext" tvg-name="M+ LaLiga 3" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/M%2B%20LaLiga%20TV%203.png" group-title="FUTBOL",M+ LaLiga 3
-http://39j3jjd3.upfebdm.xyz:80/play/FK79ANJ5EH/X3xfv6udENyD/165398.m3u8 
+http://39j3jjd3.upfebdm.xyz:80/play/FK79ANJ5EH/X3xfv6udENyD/953990.m3u8 
 
 #EXTINF:-1 tvg-id="ext" tvg-name="M+ LaLiga 3" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/M%2B%20LaLiga%20TV%203.png" group-title="FUTBOL",M+ LaLiga 3 (VPN)
 http://neopneojh.top:8080/live/5041729235567191/h7z3irwyqrz4/147118.m3u8 
@@ -103,7 +103,7 @@ acestream://5d75fbc6900598e32cfe9a3dae5517d4d69d75ba
 #EXTINF:-1 tvg-id="ext" tvg-name="M+ LaLiga 4" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/M%2B%20LaLiga%20TV%204.png" group-title="FUTBOL",M+ LaLiga 4
 http://5213b9f1d32fd6c567c09e04c29a2887.spadas.dabamen.lol:25461/live/Ksx5xIBZZL/966622961926/30604.m3u8
 #EXTINF:-1 tvg-id="ext" tvg-name="M+ LaLiga 4" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/M%2B%20LaLiga%20TV%204.png" group-title="FUTBOL",M+ LaLiga 4
-http://39j3jjd3.upfebdm.xyz:80/play/FK79ANJ5EH/X3xfv6udENyD/165398.m3u8 
+http://39j3jjd3.upfebdm.xyz:80/play/FK79ANJ5EH/X3xfv6udENyD/953991.m3u8 
    
 #EXTINF:-1 tvg-id="ext" tvg-name="M+ LaLiga 4" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/M%2B%20LaLiga%20TV%204.png" group-title="FUTBOL",M+ LaLiga 4 (VPN)
 http://neopneojh.top:8080/live/5041729235567191/h7z3irwyqrz4/147119.m3u8
@@ -111,6 +111,10 @@ http://neopneojh.top:8080/live/5041729235567191/h7z3irwyqrz4/147119.m3u8
 #EXTINF:-1 tvg-id="ext" tvg-name="M+ LaLiga 4" tvg-logo="https://marchukan.com/wp-content/uploads/2018/02/ACE-logo.png" group-title="FUTBOL",M+ LaLiga 4 (ACE)
 acestream://22178d72e0f255dedd7e56f9474fea879289a6f1       
           
+#EXTINF:-1 tvg-id="ext" tvg-name="M+ LaLiga 5" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/M%2B%20LaLiga%20TV%205.png" group-title="FUTBOL",M+ LaLiga 4
+http://39j3jjd3.upfebdm.xyz:80/play/FK79ANJ5EH/X3xfv6udENyD/980273.m3u8 
+
+
 
 #EXTINF:-1 tvg-id="ext" tvg-name="Movistar+" tvg-logo="http://cdn.logos.noaccesss.me/logo/MOVISTAR/1_0_19_74D4_3F8_1_C00000_0_0_0.png" group-title="FUTBOL",Movistar+
 http://5213b9f1d32fd6c567c09e04c29a2887.spadas.dabamen.lol:25461/live/Ksx5xIBZZL/966622961926/26663.m3u8
