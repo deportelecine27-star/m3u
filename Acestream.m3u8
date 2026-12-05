@@ -49,9 +49,7 @@ acestream://22178d72e0f255dedd7e56f9474fea879289a6f1
 
 
 #EXTINF:-1 tvg-logo="https://i.ibb.co/CBdGc9f/hypermotion1.png" tvg-id="LaLiga TV Hypermotion HD" group-title="HYPERMOTION", HYPERMOTION --> ELCANO
-acestream://9b252f58fa062ad479621045565072fa2c5cedf5
-#EXTINF:-1 tvg-logo="https://i.ibb.co/CBdGc9f/hypermotion1.png" tvg-id="LaLiga TV Hypermotion HD" group-title="HYPERMOTION", HYPERMOTION --> ELCANO
-acestream://1b67f6ee79e186ef13733e9e7a6d30aae1f7ed55
+acestream://0623294ea7e2b2eb1272ae8d83d3673afde9d3ca 
 
 #EXTINF:-1 tvg-logo="https://i.ibb.co/8K0VrQV/hypermotion2.png" tvg-id="LaLiga TV Hypermotion 2" group-title="HYPERMOTION", HYPERMOTION 2 --> ELCANO
 acestream://05c7288c220501d14598ff4f31f54e0195b1a3bc
