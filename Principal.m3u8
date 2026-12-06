@@ -747,7 +747,7 @@ acestream://9821bfd262dd41a791b9cb5175314fa227dc139e
 #EXTINF:-1 tvg-id="TDT" tvg-name="LA 1" tvg-logo="https://docdog.top/logo/countries/spain/movistar/LA_1.png" group-title="TDT",LA 1
 https://rtvelivestream.rtve.es/rtvesec/la1/la1_main_720.m3u8          
 
-#EXTINF:-1 tvg-id="TDT" tvg-name="LA 1" tvg-logo="https://docdog.top/logo/countries/spain/movistar/LA_2.png" group-title="TDT",LA 2
+#EXTINF:-1 tvg-id="TDT" tvg-name="LA 2" tvg-logo="https://docdog.top/logo/countries/spain/movistar/LA_2.png" group-title="TDT",LA 2
 https://rtvelivestream.rtve.es/rtvesec/la2/la2_main_720.m3u8 
   
 #EXTINF:-1 tvg-id="0" tvg-name="ANTENA 3" tvg-logo="https://docdog.top/logo/countries/spain/movistar/Antena_3.png" group-title="TDT",ANTENA 3
