@@ -120,28 +120,28 @@ http://39j3jjd3.upfebdm.xyz:80/play/FK79ANJ5EH/X3xfv6udENyD/980273.m3u8
 
 
 
-#EXTINF:-1 tvg-id="ext" tvg-name="Movistar+" tvg-logo="http://cdn.logos.noaccesss.me/logo/MOVISTAR/1_0_19_74D4_3F8_1_C00000_0_0_0.png" group-title="FUTBOL",Movistar+
+#EXTINF:-1 tvg-id="ext" tvg-name="Movistar Plus" tvg-logo="http://cdn.logos.noaccesss.me/logo/MOVISTAR/1_0_19_74D4_3F8_1_C00000_0_0_0.png" group-title="FUTBOL",Movistar+
 http://5213b9f1d32fd6c567c09e04c29a2887.spadas.dabamen.lol:25461/live/Ksx5xIBZZL/966622961926/26663.m3u8
-#EXTINF:-1 tvg-id="ext" tvg-name="Movistar+" tvg-logo="http://cdn.logos.noaccesss.me/logo/MOVISTAR/1_0_19_74D4_3F8_1_C00000_0_0_0.png" group-title="FUTBOL",Movistar+
+#EXTINF:-1 tvg-id="ext" tvg-name="Movistar Plus" tvg-logo="http://cdn.logos.noaccesss.me/logo/MOVISTAR/1_0_19_74D4_3F8_1_C00000_0_0_0.png" group-title="FUTBOL",Movistar+
 http://39j3jjd3.upfebdm.xyz:80/play/FK79ANJ5EH/X3xfv6udENyD/1298189.m3u8     
-#EXTINF:-1 tvg-id="ext" tvg-name="Movistar+" tvg-logo="http://cdn.logos.noaccesss.me/logo/MOVISTAR/1_0_19_74D4_3F8_1_C00000_0_0_0.png" group-title="FUTBOL",Movistar+
+#EXTINF:-1 tvg-id="ext" tvg-name="Movistar Plus" tvg-logo="http://cdn.logos.noaccesss.me/logo/MOVISTAR/1_0_19_74D4_3F8_1_C00000_0_0_0.png" group-title="FUTBOL",Movistar+
 http://vod.supremetv.live:80/play/live.php?mac=00:1A:79:A8:4F:12&stream=1547216&extension=m3u8&play_token=whBsmvo6g2
      
-#EXTINF:-1 tvg-id="ext" tvg-name="Movistar+" tvg-logo="http://cdn.logos.noaccesss.me/logo/MOVISTAR/1_0_19_74D4_3F8_1_C00000_0_0_0.png" group-title="FUTBOL",Movistar+ (VPN)
+#EXTINF:-1 tvg-id="ext" tvg-name="Movistar Plus" tvg-logo="http://cdn.logos.noaccesss.me/logo/MOVISTAR/1_0_19_74D4_3F8_1_C00000_0_0_0.png" group-title="FUTBOL",Movistar+ (VPN)
 http://neopneojh.top:8080/live/5041729235567191/h7z3irwyqrz4/57285.m3u8     
           
    
-#EXTINF:-1 tvg-id="ext" tvg-name="Movistar+" tvg-logo="https://marchukan.com/wp-content/uploads/2018/02/ACE-logo.png" group-title="FUTBOL",Movistar+  (ACE)
+#EXTINF:-1 tvg-id="ext" tvg-name="Movistar Plus" tvg-logo="https://marchukan.com/wp-content/uploads/2018/02/ACE-logo.png" group-title="FUTBOL",Movistar+  (ACE)
 acestream://423d84a999fde31dd1cebad55a55ae7160664b21
 #EXTINF:-1 tvg-id="ext" tvg-name="Movistar Plus" tvg-logo="https://marchukan.com/wp-content/uploads/2018/02/ACE-logo.png" group-title="FUTBOL",Movistar+  (ACE)
 acestream://307dc7009b8649338d8325acfe18e4129239404d
      
-#EXTINF:-1 tvg-id="ext" tvg-name="Movistar+ 2" tvg-logo="http://cdn.logos.noaccesss.me/logo/MOVISTAR/1_0_19_74D4_3F8_1_C00000_0_0_0.png" group-title="FUTBOL",Movistar+ 2
+#EXTINF:-1 tvg-id="ext" tvg-name="Movistar Plus 2" tvg-logo="http://cdn.logos.noaccesss.me/logo/MOVISTAR/1_0_19_74D4_3F8_1_C00000_0_0_0.png" group-title="FUTBOL",Movistar+ 2
 http://5213b9f1d32fd6c567c09e04c29a2887.spadas.dabamen.lol:25461/live/Ksx5xIBZZL/966622961926/26665.m3u8 
-#EXTINF:-1 tvg-id="ext" tvg-name="Movistar+" tvg-logo="http://cdn.logos.noaccesss.me/logo/MOVISTAR/1_0_19_74D4_3F8_1_C00000_0_0_0.png" group-title="FUTBOL",Movistar+ 2
+#EXTINF:-1 tvg-id="ext" tvg-name="Movistar Plus 2" tvg-logo="http://cdn.logos.noaccesss.me/logo/MOVISTAR/1_0_19_74D4_3F8_1_C00000_0_0_0.png" group-title="FUTBOL",Movistar+ 2
 http://39j3jjd3.upfebdm.xyz:80/play/FK79ANJ5EH/X3xfv6udENyD/646237.m3u8 
      
-#EXTINF:-1 tvg-id="ext" tvg-name="Movistar+ 2" tvg-logo="https://marchukan.com/wp-content/uploads/2018/02/ACE-logo.png" group-title="FUTBOL",Movistar+ 2 (ACE)
+#EXTINF:-1 tvg-id="ext" tvg-name="Movistar Plus 2" tvg-logo="https://marchukan.com/wp-content/uploads/2018/02/ACE-logo.png" group-title="FUTBOL",Movistar+ 2 (ACE)
 acestream://e19c1fc5e3ada56c60d45257f7f4ed0d14bf7003 
      
      
