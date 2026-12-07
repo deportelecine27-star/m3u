@@ -131,9 +131,9 @@ http://vod.supremetv.live:80/play/live.php?mac=00:1A:79:A8:4F:12&stream=1547216&
 http://neopneojh.top:8080/live/5041729235567191/h7z3irwyqrz4/57285.m3u8     
           
    
-#EXTINF:-1 tvg-id="ext" tvg-name="Movistar+" tvg-logo="https://marchukan.com/wp-content/uploads/2018/02/ACE-logo.png" group-title="FUTBOL",M+ Plus  (ACE)
+#EXTINF:-1 tvg-id="ext" tvg-name="Movistar+" tvg-logo="https://marchukan.com/wp-content/uploads/2018/02/ACE-logo.png" group-title="FUTBOL",Movistar+  (ACE)
 acestream://423d84a999fde31dd1cebad55a55ae7160664b21
-#EXTINF:-1 tvg-id="ext" tvg-name="Movistar+" tvg-logo="https://marchukan.com/wp-content/uploads/2018/02/ACE-logo.png" group-title="FUTBOL",M+ Plus  (ACE)
+#EXTINF:-1 tvg-id="ext" tvg-name="Movistar Plus" tvg-logo="https://marchukan.com/wp-content/uploads/2018/02/ACE-logo.png" group-title="FUTBOL",Movistar+  (ACE)
 acestream://307dc7009b8649338d8325acfe18e4129239404d
      
 #EXTINF:-1 tvg-id="ext" tvg-name="Movistar+ 2" tvg-logo="http://cdn.logos.noaccesss.me/logo/MOVISTAR/1_0_19_74D4_3F8_1_C00000_0_0_0.png" group-title="FUTBOL",Movistar+ 2
