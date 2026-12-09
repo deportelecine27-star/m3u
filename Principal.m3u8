@@ -225,15 +225,12 @@ http://vod.supremetv.live:80/play/live.php?mac=00:1A:79:A8:4F:12&stream=1777910&
 #EXTINF:-1 tvg-id="ext" tvg-name="M+ LCAMPEONES 2" tvg-logo="http://cdn.logos.noaccesss.me/logo/MOVISTAR/1_0_19_74D5_3F8_1_C00000_0_0_0.png" group-title="FUTBOL",M+ Liga de Campeones 2 (VPN)
 http://neopneojh.top:8080/live/5041729235567191/h7z3irwyqrz4/58115.m3u8
   
-#EXTINF:-1 tvg-id="ext" tvg-name="Liga de Campeones 2" tvg-logo="https://marchukan.com/wp-content/uploads/2018/02/ACE-logo.png" group-title="FUTBOL",M+ Liga de Campeones 2 (ACE)
-acestream://338b5de78b0b40a6f9ca3cc0cf9be93341b9ceea          
-#EXTINF:-1 tvg-id="ext" tvg-name="Liga de Campeones 2" tvg-logo="https://marchukan.com/wp-content/uploads/2018/02/ACE-logo.png" group-title="FUTBOL",M+ Liga de Campeones 2 (ACE)
-acestream://560e2c415c3a5f1fa5b7a7a7d3329e19d648745c          
-#EXTINF:-1 tvg-id="ext" tvg-name="Liga de Campeones 2" tvg-logo="https://marchukan.com/wp-content/uploads/2018/02/ACE-logo.png" group-title="FUTBOL",M+ Liga de Campeones 2 (ACE)
-acestream://8156912ae14f6174a19c8a4efcf36a06e847f632          
-#EXTINF:-1 tvg-id="ext" tvg-name="Liga de Campeones 2" tvg-logo="https://marchukan.com/wp-content/uploads/2018/02/ACE-logo.png" group-title="FUTBOL",M+ Liga de Campeones 2 (ACE)
-acestream://e7d8cae7f693fe46e89bbf74820caac9ffb32a30        
- 
+#EXTINF:-1 tvg-logo="https://marchukan.com/wp-content/uploads/2018/02/ACE-logo.png" tvg-id="M+ Liga de Campeones 2" group-title="FUTBOL",M+ Liga de Campeones 2 (ACE)
+acestream://338b5de78b0b40a6f9ca3cc0cf9be93341b9ceea
+#EXTINF:-1 tvg-logo="https://marchukan.com/wp-content/uploads/2018/02/ACE-logo.png" tvg-id="M+ Liga de Campeones 2" group-title="FUTBOL",M+ Liga de Campeones 2 (ACE)
+acestream://658946dcef46b8a61cf8d877ec3849b4bcd2a36b
+#EXTINF:-1 tvg-logo="https://marchukan.com/wp-content/uploads/2018/02/ACE-logo.png" tvg-id="M+ Liga de Campeones 2" group-title="FUTBOL",M+ Liga de Campeones 2 (ACE)
+acestream://898687650f0735e2cb74669f6fb499cd4b8b25b6
     
      
 
@@ -247,8 +244,10 @@ http://vod.supremetv.live:80/play/live.php?mac=00:1A:79:A8:4F:12&stream=1777902&
 #EXTINF:-1 tvg-id="ext" tvg-name="Liga de Campeones 3" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/M%2B%20Liga%20de%20Campeones%203.png" group-title="FUTBOL",M+ Liga de Campeones 3 (VPN)
 http://neopneojh.top:8080/live/5041729235567191/h7z3irwyqrz4/58116.m3u8
     
-#EXTINF:-1 tvg-id="ext" tvg-name="Liga de Campeones 3" tvg-logo="https://marchukan.com/wp-content/uploads/2018/02/ACE-logo.png" group-title="FUTBOL",M+ Liga de Campeones 3 (ACE)
-acestream://0a0b5378b86ba925ee783e21060939f37d1acd12 
+#EXTINF:-1 tvg-logo="https://marchukan.com/wp-content/uploads/2018/02/ACE-logo.png" tvg-id="M+ Liga de Campeones 3" group-title="FUTBOL",M+ Liga de Campeones 3 (ACE)
+acestream://0463c6bb51aba60f56ac2d1e5ae73da08874ffd7
+#EXTINF:-1 tvg-logo="https://marchukan.com/wp-content/uploads/2018/02/ACE-logo.png" tvg-id="M+ Liga de Campeones 3" group-title="FUTBOL",M+ Liga de(ACE)
+acestream://4a8c459ada61a43bd27832acb4167e3fd38d1744
  
      
 #EXTINF:-1 tvg-id="ext" tvg-name="Liga de Campeones 4" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/M%2B%20Liga%20de%20Campeones%204.png" group-title="FUTBOL",M+ Liga de Campeones 4
@@ -261,8 +260,10 @@ http://vod.supremetv.live:80/play/live.php?mac=00:1A:79:A8:4F:12&stream=1777901&
 #EXTINF:-1 tvg-id="ext" tvg-name="Liga de Campeones 4" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/M%2B%20Liga%20de%20Campeones%204.png" group-title="FUTBOL",M+ Liga de Campeones 4 (VPN)
 http://neopneojh.top:8080/live/5041729235567191/h7z3irwyqrz4/5665.m3u8 
           
-#EXTINF:-1 tvg-id="ext" tvg-name="Liga de Campeones 4" tvg-logo="https://marchukan.com/wp-content/uploads/2018/02/ACE-logo.png" group-title="FUTBOL",M+ Liga de Campeones 4 (ACE)
-acestream://6fbab1d8d6bf93c4bc7552714aa3bb54ebf7b661 
+#EXTINF:-1 tvg-logo="https://marchukan.com/wp-content/uploads/2018/02/ACE-logo.png" tvg-id="M+ Liga de Campeones 4" group-title="FUTBOL",M+ Liga de Campeones 4 (ACE)
+acestream://83ecdb4034be5ef94508a2251324b78533dace47
+#EXTINF:-1 tvg-logo="https://marchukan.com/wp-content/uploads/2018/02/ACE-logo.png" tvg-id="M+ Liga de Campeones 4" group-title="FUTBOL",M+ Liga de Campeones 4 (ACE)
+acestream://6fbab1d8d6bf93c4bc7552714aa3bb54ebf7b661
      
    
 #EXTINF:-1 tvg-id="ext" tvg-name="Liga de Campeones 5" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/M%2B%20Liga%20de%20Campeones%205.png" group-title="FUTBOL",M+ Liga de Campeones 5
@@ -275,8 +276,10 @@ http://vod.supremetv.live:80/play/live.php?mac=00:1A:79:A8:4F:12&stream=1777900&
 #EXTINF:-1 tvg-id="ext" tvg-name="Liga de Campeones 5" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/M%2B%20Liga%20de%20Campeones%205.png" group-title="FUTBOL",M+ Liga de Campeones 5 (VPN)
 http://neopneojh.top:8080/live/5041729235567191/h7z3irwyqrz4/5666.m3u8
      
-#EXTINF:-1 tvg-id="ext" tvg-name="Liga de Campeones 5" tvg-logo="https://marchukan.com/wp-content/uploads/2018/02/ACE-logo.png" group-title="FUTBOL",M+ Liga de Campeones 5 (ACE)
-acestream://3e430d14ef1cf1c147c7b06332081291e05a1431 
+#EXTINF:-1 tvg-logo="https://marchukan.com/wp-content/uploads/2018/02/ACE-logo.png" tvg-id="M+ Liga de Campeones 5" group-title="FUTBOL",M+ Liga de Campeones 5 (ACE)
+acestream://3e430d14ef1cf1c147c7b06332081291e05a1431
+#EXTINF:-1 tvg-logo="https://marchukan.com/wp-content/uploads/2018/02/ACE-logo.png" tvg-id="M+ Liga de Campeones 5" group-title="FUTBOL",M+ Liga de Campeones 5 (ACE)
+acestream://6a383a837d04fe3c6e16da4c5a8ff76b7132c969
 
 
 #EXTINF:-1 tvg-id="ext" tvg-name="Liga de Campeones 6" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/M%2B%20Liga%20de%20Campeones%206.png" group-title="FUTBOL",M+ Liga de Campeones 6
@@ -289,18 +292,29 @@ http://vod.supremetv.live:80/play/live.php?mac=00:1A:79:A8:4F:12&stream=1777899&
 #EXTINF:-1 tvg-id="ext" tvg-name="Liga de Campeones 6" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/M%2B%20Liga%20de%20Campeones%206.png" group-title="FUTBOL",M+ Liga de Campeones 6 (VPN)
 http://neopneojh.top:8080/live/5041729235567191/h7z3irwyqrz4/5667.m3u8
 
+#EXTINF:-1 tvg-logo="https://marchukan.com/wp-content/uploads/2018/02/ACE-logo.png" tvg-id="M+ Liga de Campeones 6" group-title="FUTBOL",M+ Liga de Campeones 6 (ACE)
+acestream://71b6746904a54c0ab4766a88aa033aa391f11287
+
+
 #EXTINF:-1 tvg-id="ext" tvg-name="Liga de Campeones 7" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/M%2B%20Liga%20de%20Campeones%207.png" group-title="FUTBOL",M+ Liga de Campeones 7
-http://en.prmuim.com:8080/live/PF53G9a8yfUk/n3eG57wwQuKY/27127.m3u8    
+http://en.prmuim.com:8080/live/PF53G9a8yfUk/n3eG57wwQuKY/27127.m3u8
+
+#EXTINF:-1 tvg-logo="https://marchukan.com/wp-content/uploads/2018/02/ACE-logo.png" tvg-id="M+ Liga de Campeones 7" group-title="FUTBOL",M+ Liga de Campeones 7 (ACE)
+acestream://60484aaafddbf861a37db13ea37a220e32d9dded
          
 #EXTINF:-1 tvg-id="ext" tvg-name="Liga de Campeones 8" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/M%2B%20Liga%20de%20Campeones%208.png" group-title="FUTBOL",M+ Liga de Campeones 8
-http://en.prmuim.com:8080/live/PF53G9a8yfUk/n3eG57wwQuKY/27128.m3u8 
+http://en.prmuim.com:8080/live/PF53G9a8yfUk/n3eG57wwQuKY/27128.m3u8
+
+#EXTINF:-1 tvg-logo="https://marchukan.com/wp-content/uploads/2018/02/ACE-logo.png" tvg-id="M+ Liga de Campeones 8" group-title="FUTBOL",M+ Liga de Campeones 8 (ACE)
+acestream://2293c2daea2fd2e0a114c35ac6162a83b96c9335
      
 #EXTINF:-1 tvg-id="ext" tvg-name="Liga de Campeones 9" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/M%2B%20Liga%20de%20Campeones%209.png" group-title="FUTBOL",M+ Liga de Campeones 9
-http://en.prmuim.com:8080/live/PF53G9a8yfUk/n3eG57wwQuKY/27129.m3u8"}]},     
+http://en.prmuim.com:8080/live/PF53G9a8yfUk/n3eG57wwQuKY/27129.m3u8
      
-     
-     
-{"title":"<b>DAZN</b>","folder":[      
+#EXTINF:-1 tvg-logo="https://marchukan.com/wp-content/uploads/2018/02/ACE-logo.png" tvg-id="M+ Liga de Campeones 9" group-title="FUTBOL",M+ Liga de Campeones 9 (ACE)
+acestream://af94c3b25bd2e4e5fa96e177c6a96bced83d225c     
+
+
      
 #EXTINF:-1 tvg-id="ext" tvg-name="DAZN MOTOGP" tvg-logo="https://image.discovery.indazn.com/eu/v4/onboarding-images/none/sn_2e554vbpw7g0ykhl0rziuabxl/fill/center/top/none/100/0/0/png/image/25/g" group-title="DAZN",DAZN MOTOGP
 http://cb13d0a1c0d4b24e22dfe0f9fe95eb52.spadas.dabamen.lol:25461/live/Ksx5xIBZZL/966622961926/31119.m3u8  
