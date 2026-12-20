@@ -37,8 +37,8 @@ http://vod.supremetv.live:80/play/live.php?mac=00:1A:79:A8:4F:12&stream=1547249&
 http://neopneojh.top:8080/live/5041729235567191/h7z3irwyqrz4/57476.m3u8
      
      
-     
-      
+#EXTINF:-1 tvg-id="ext" tvg-name="Dazn LaLiga 2" tvg-logo="https://marchukan.com/wp-content/uploads/2018/02/ACE-logo.png" group-title="FUTBOL",Dazn LaLiga 2 (ACE)     
+acestream://ed8ddc50935a8455f87feacd05f77aa3ebc47841      
 #EXTINF:-1 tvg-id="ext" tvg-name="Dazn LaLiga 2" tvg-logo="https://marchukan.com/wp-content/uploads/2018/02/ACE-logo.png" group-title="FUTBOL",Dazn LaLiga 2 (ACE)
 acestream://e8b742b2d33a53f7c3c190e0cdbdcc8904eb3607    
          
