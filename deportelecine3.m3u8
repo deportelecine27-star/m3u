@@ -3,8 +3,7 @@
 
 
 
-#EXTINF:-1 tvg-id="" tvg-name="ALQUILER 2 HD" tvg-logo="https://go4.pw/SPAIN/ALQUILER.png" group-title="MOVISTAR+ ALQUILER",ALQUILER 2 HD
-http://adfmedya.space:80/P3T11MQ/XUM8GY7/665475
+
 
 
 
@@ -715,11 +714,11 @@ http://adfmedya.space:80/P3T11MQ/XUM8GY7/1061211
 http://adfmedya.space:80/P3T11MQ/XUM8GY7/1140842
 #EXTINF:-1 tvg-id="natgeowild.fr" tvg-name="LA SÉPTIMA FHD" tvg-logo="https://go4.pw/SPAIN/LASÉPTIMA1.png" group-title="TDT",LA SÉPTIMA FHD
 http://adfmedya.space:80/P3T11MQ/XUM8GY7/57058
-#EXTINF:-1 tvg-id="realmadridtv.es" tvg-name="REAL MADRID TV FHD" tvg-logo="https://go4.pw/SPAIN/realmadrid.png" group-title="Deportes",REAL MADRID TV FHD
+#EXTINF:-1 tvg-id="realmadridtv.es" tvg-name="REAL MADRID TV FHD" tvg-logo="https://go4.pw/SPAIN/realmadrid.png" group-title="DEPORTES",REAL MADRID TV FHD
 http://adfmedya.space:80/P3T11MQ/XUM8GY7/977974
-#EXTINF:-1 tvg-id="realmadridtv.es" tvg-name="REAL MADRID TV HD" tvg-logo="https://go4.pw/SPAIN/realmadrid.png" group-title="Deportes",REAL MADRID TV HD
+#EXTINF:-1 tvg-id="realmadridtv.es" tvg-name="REAL MADRID TV HD" tvg-logo="https://go4.pw/SPAIN/realmadrid.png" group-title="DEPORTES",REAL MADRID TV HD
 http://adfmedya.space:80/P3T11MQ/XUM8GY7/1029281
-#EXTINF:-1 tvg-id="realmadridtv.es" tvg-name="REAL MADRID TV SD" tvg-logo="https://go4.pw/SPAIN/realmadrid.png" group-title="Deportes",REAL MADRID TV SD
+#EXTINF:-1 tvg-id="realmadridtv.es" tvg-name="REAL MADRID TV SD" tvg-logo="https://go4.pw/SPAIN/realmadrid.png" group-title="DEPORTES",REAL MADRID TV SD
 http://adfmedya.space:80/P3T11MQ/XUM8GY7/1061343
 #EXTINF:-1 tvg-id="" tvg-name="BETIS TV HD" tvg-logo="https://go4.pw/SPAIN/BETIS.png" group-title="DEPORTES",BETIS TV HD
 http://adfmedya.space:80/P3T11MQ/XUM8GY7/1029700
@@ -1423,6 +1422,11 @@ http://adfmedya.space:80/P3T11MQ/XUM8GY7/1027560
 http://adfmedya.space:80/P3T11MQ/XUM8GY7/1027561
 #EXTINF:-1 tvg-id="" tvg-name="MOVISTAR PELICULAS 5 HD" tvg-logo="https://go4.pw/SPAIN/MOVISTAR.png" group-title="MOVISTAR+ALQUILER",MOVISTAR PELICULAS 5 HD
 http://adfmedya.space:80/P3T11MQ/XUM8GY7/1027562
+
+#EXTINF:-1 tvg-id="" tvg-name="ALQUILER 2 HD" tvg-logo="https://go4.pw/SPAIN/ALQUILER.png" group-title="MOVISTAR+ALQUILER",ALQUILER 2 HD
+http://adfmedya.space:80/P3T11MQ/XUM8GY7/665475
+
+
 #EXTINF:-1 tvg-id="13tv.es" tvg-name="MOVISTAR SERIESMANIA HD" tvg-logo="https://go4.pw/SPAIN/XTRA.png" group-title="MOVISTAR+",MOVISTAR SERIESMANIA HD
 http://adfmedya.space:80/P3T11MQ/XUM8GY7/21296
 #EXTINF:-1 tvg-id="moviestardrama.es" tvg-name="MOVISTAR DRAMA HD" tvg-logo="https://go4.pw/EUROPE/SPAIN/M.DRAMA.png" group-title="MOVISTAR+",MOVISTAR DRAMA HD
