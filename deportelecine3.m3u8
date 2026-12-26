@@ -1,161 +1,158 @@
-﻿#EXTM3U
-
-#EXTINF:-1 tvg-id="" tvg-name="##### TDT ESPAÑA VIP #####" tvg-logo="https://go4.pw/EUROPE/SPAIN/SPAIN.png" group-title="TDT ESPAÑA VIP",##### TDT ESPAÑA VIP #####
+#EXTINF:-1 tvg-id="" tvg-name="##### TDT ESPAÑA VIP #####" tvg-logo="https://go4.pw/EUROPE/SPAIN/SPAIN.png" group-title="TDT",##### TDT ESPAÑA VIP #####
 http://adfmedya.space:80/P3T11MQ/XUM8GY7/1359898
-#EXTINF:-1 tvg-id="" tvg-name="LA 1 4K/UHD" tvg-logo="https://go4.pw/SPAIN/LA_1_CATALUNA.png" group-title="TDT ESPAÑA VIP",LA 1 4K/UHD
+#EXTINF:-1 tvg-id="" tvg-name="LA 1 4K/UHD" tvg-logo="https://go4.pw/SPAIN/LA_1_CATALUNA.png" group-title="TDT",LA 1 4K/UHD
 http://adfmedya.space:80/P3T11MQ/XUM8GY7/1359899
-#EXTINF:-1 tvg-id="" tvg-name="LA 1 HEVC" tvg-logo="https://go4.pw/SPAIN/LA_1_CATALUNA.png" group-title="TDT ESPAÑA VIP",LA 1 HEVC
+#EXTINF:-1 tvg-id="" tvg-name="LA 1 HEVC" tvg-logo="https://go4.pw/SPAIN/LA_1_CATALUNA.png" group-title="TDT",LA 1 HEVC
 http://adfmedya.space:80/P3T11MQ/XUM8GY7/1359900
-#EXTINF:-1 tvg-id="" tvg-name="LA 1 FHD" tvg-logo="https://go4.pw/SPAIN/LA_1_CATALUNA.png" group-title="TDT ESPAÑA VIP",LA 1 FHD
+#EXTINF:-1 tvg-id="" tvg-name="LA 1 FHD" tvg-logo="https://go4.pw/SPAIN/LA_1_CATALUNA.png" group-title="TDT",LA 1 FHD
 http://adfmedya.space:80/P3T11MQ/XUM8GY7/1359901
-
-#EXTINF:-1 tvg-id="" tvg-name="LA 1 HD" tvg-logo="https://go4.pw/SPAIN/LA_1_CATALUNA.png" group-title="TDT ESPAÑA VIP",LA 1 HD
+#EXTINF:-1 tvg-id="" tvg-name="LA 1 HD" tvg-logo="https://go4.pw/SPAIN/LA_1_CATALUNA.png" group-title="TDT",LA 1 HD
 http://adfmedya.space:80/P3T11MQ/XUM8GY7/1359902
-#EXTINF:-1 tvg-id="" tvg-name="LA 1 SD" tvg-logo="https://go4.pw/SPAIN/LA_1_CATALUNA.png" group-title="TDT ESPAÑA VIP",LA 1 SD
+#EXTINF:-1 tvg-id="" tvg-name="LA 1 SD" tvg-logo="https://go4.pw/SPAIN/LA_1_CATALUNA.png" group-title="TDT",LA 1 SD
 http://adfmedya.space:80/P3T11MQ/XUM8GY7/1359903
-#EXTINF:-1 tvg-id="" tvg-name="LA 2 FHD" tvg-logo="https://go4.pw/EUROPE/SPAIN/LA2.png" group-title="TDT ESPAÑA VIP",LA 2 FHD
+#EXTINF:-1 tvg-id="" tvg-name="LA 2 FHD" tvg-logo="https://go4.pw/EUROPE/SPAIN/LA2.png" group-title="TDT",LA 2 FHD
 http://adfmedya.space:80/P3T11MQ/XUM8GY7/1359904
-#EXTINF:-1 tvg-id="" tvg-name="LA 2 HD" tvg-logo="https://go4.pw/EUROPE/SPAIN/LA2.png" group-title="TDT ESPAÑA VIP",LA 2 HD
+#EXTINF:-1 tvg-id="" tvg-name="LA 2 HD" tvg-logo="https://go4.pw/EUROPE/SPAIN/LA2.png" group-title="TDT",LA 2 HD
 http://adfmedya.space:80/P3T11MQ/XUM8GY7/1359905
-#EXTINF:-1 tvg-id="" tvg-name="LA 2 SD" tvg-logo="https://go4.pw/EUROPE/SPAIN/LA2.png" group-title="TDT ESPAÑA VIP",LA 2 SD
+#EXTINF:-1 tvg-id="" tvg-name="LA 2 SD" tvg-logo="https://go4.pw/EUROPE/SPAIN/LA2.png" group-title="TDT",LA 2 SD
 http://adfmedya.space:80/P3T11MQ/XUM8GY7/1359906
-#EXTINF:-1 tvg-id="" tvg-name="24H TVE FHD" tvg-logo="https://go4.pw/EUROPE/PORTUGAL/TVE24.png" group-title="TDT ESPAÑA VIP",24H TVE FHD
+#EXTINF:-1 tvg-id="" tvg-name="24H TVE FHD" tvg-logo="https://go4.pw/EUROPE/PORTUGAL/TVE24.png" group-title="TDT",24H TVE FHD
 http://adfmedya.space:80/P3T11MQ/XUM8GY7/1359907
-#EXTINF:-1 tvg-id="" tvg-name="24H TVE HD" tvg-logo="https://go4.pw/EUROPE/PORTUGAL/TVE24.png" group-title="TDT ESPAÑA VIP",24H TVE HD
+#EXTINF:-1 tvg-id="" tvg-name="24H TVE HD" tvg-logo="https://go4.pw/EUROPE/PORTUGAL/TVE24.png" group-title="TDT",24H TVE HD
 http://adfmedya.space:80/P3T11MQ/XUM8GY7/1359908
-#EXTINF:-1 tvg-id="" tvg-name="24H TVE SD" tvg-logo="https://go4.pw/EUROPE/PORTUGAL/TVE24.png" group-title="TDT ESPAÑA VIP",24H TVE SD
+#EXTINF:-1 tvg-id="" tvg-name="24H TVE SD" tvg-logo="https://go4.pw/EUROPE/PORTUGAL/TVE24.png" group-title="TDT",24H TVE SD
 http://adfmedya.space:80/P3T11MQ/XUM8GY7/1359909
-#EXTINF:-1 tvg-id="" tvg-name="ANTENA 3 HEVC" tvg-logo="https://go4.pw/EUROPE/SPAIN/ANTENA3HD.png" group-title="TDT ESPAÑA VIP",ANTENA 3 HEVC
+#EXTINF:-1 tvg-id="" tvg-name="ANTENA 3 HEVC" tvg-logo="https://go4.pw/EUROPE/SPAIN/ANTENA3HD.png" group-title="TDT",ANTENA 3 HEVC
 http://adfmedya.space:80/P3T11MQ/XUM8GY7/1359910
-#EXTINF:-1 tvg-id="" tvg-name="ANTENA 3 FHD" tvg-logo="https://go4.pw/EUROPE/SPAIN/ANTENA3HD.png" group-title="TDT ESPAÑA VIP",ANTENA 3 FHD
+#EXTINF:-1 tvg-id="" tvg-name="ANTENA 3 FHD" tvg-logo="https://go4.pw/EUROPE/SPAIN/ANTENA3HD.png" group-title="TDT",ANTENA 3 FHD
 http://adfmedya.space:80/P3T11MQ/XUM8GY7/1359911
-#EXTINF:-1 tvg-id="" tvg-name="ANTENA 3 HD" tvg-logo="https://go4.pw/EUROPE/SPAIN/ANTENA3HD.png" group-title="TDT ESPAÑA VIP",ANTENA 3 HD
+#EXTINF:-1 tvg-id="" tvg-name="ANTENA 3 HD" tvg-logo="https://go4.pw/EUROPE/SPAIN/ANTENA3HD.png" group-title="TDT",ANTENA 3 HD
 http://adfmedya.space:80/P3T11MQ/XUM8GY7/1359912
-#EXTINF:-1 tvg-id="" tvg-name="ANTENA 3 SD" tvg-logo="https://go4.pw/EUROPE/SPAIN/ANTENA3HD.png" group-title="TDT ESPAÑA VIP",ANTENA 3 SD
+#EXTINF:-1 tvg-id="" tvg-name="ANTENA 3 SD" tvg-logo="https://go4.pw/EUROPE/SPAIN/ANTENA3HD.png" group-title="TDT",ANTENA 3 SD
 http://adfmedya.space:80/P3T11MQ/XUM8GY7/1359913
-#EXTINF:-1 tvg-id="" tvg-name="ANTENA 3 INT." tvg-logo="https://go4.pw/EUROPE/SPAIN/ANTENA3HD.png" group-title="TDT ESPAÑA VIP",ANTENA 3 INT.
+#EXTINF:-1 tvg-id="" tvg-name="ANTENA 3 INT." tvg-logo="https://go4.pw/EUROPE/SPAIN/ANTENA3HD.png" group-title="TDT",ANTENA 3 INT.
 http://adfmedya.space:80/P3T11MQ/XUM8GY7/1359914
-#EXTINF:-1 tvg-id="" tvg-name="CUATRO FHD" tvg-logo="https://go4.pw/SPAIN/cuatro.png" group-title="TDT ESPAÑA VIP",CUATRO FHD
+#EXTINF:-1 tvg-id="" tvg-name="CUATRO FHD" tvg-logo="https://go4.pw/SPAIN/cuatro.png" group-title="TDT",CUATRO FHD
 http://adfmedya.space:80/P3T11MQ/XUM8GY7/1359916
-#EXTINF:-1 tvg-id="" tvg-name="CUATRO HEVC" tvg-logo="https://go4.pw/SPAIN/cuatro.png" group-title="TDT ESPAÑA VIP",CUATRO HEVC
+#EXTINF:-1 tvg-id="" tvg-name="CUATRO HEVC" tvg-logo="https://go4.pw/SPAIN/cuatro.png" group-title="TDT",CUATRO HEVC
 http://adfmedya.space:80/P3T11MQ/XUM8GY7/1359915
-#EXTINF:-1 tvg-id="" tvg-name="CUATRO HD" tvg-logo="https://go4.pw/SPAIN/cuatro.png" group-title="TDT ESPAÑA VIP",CUATRO HD
+#EXTINF:-1 tvg-id="" tvg-name="CUATRO HD" tvg-logo="https://go4.pw/SPAIN/cuatro.png" group-title="TDT",CUATRO HD
 http://adfmedya.space:80/P3T11MQ/XUM8GY7/1359917
-#EXTINF:-1 tvg-id="" tvg-name="CUATRO SD" tvg-logo="https://go4.pw/SPAIN/cuatro.png" group-title="TDT ESPAÑA VIP",CUATRO SD
+#EXTINF:-1 tvg-id="" tvg-name="CUATRO SD" tvg-logo="https://go4.pw/SPAIN/cuatro.png" group-title="TDT",CUATRO SD
 http://adfmedya.space:80/P3T11MQ/XUM8GY7/1359918
-#EXTINF:-1 tvg-id="" tvg-name="TELECINCO FHD" tvg-logo="https://go4.pw/EUROPE/SPAIN/TELECINCOHD.png" group-title="TDT ESPAÑA VIP",TELECINCO FHD
+#EXTINF:-1 tvg-id="" tvg-name="TELECINCO FHD" tvg-logo="https://go4.pw/EUROPE/SPAIN/TELECINCOHD.png" group-title="TDT",TELECINCO FHD
 http://adfmedya.space:80/P3T11MQ/XUM8GY7/1359920
-#EXTINF:-1 tvg-id="" tvg-name="TELECINCO HEVC" tvg-logo="https://go4.pw/EUROPE/SPAIN/TELECINCOHD.png" group-title="TDT ESPAÑA VIP",TELECINCO HEVC
+#EXTINF:-1 tvg-id="" tvg-name="TELECINCO HEVC" tvg-logo="https://go4.pw/EUROPE/SPAIN/TELECINCOHD.png" group-title="TDT",TELECINCO HEVC
 http://adfmedya.space:80/P3T11MQ/XUM8GY7/1359919
-#EXTINF:-1 tvg-id="" tvg-name="TELECINCO HD" tvg-logo="https://go4.pw/EUROPE/SPAIN/TELECINCOHD.png" group-title="TDT ESPAÑA VIP",TELECINCO HD
+#EXTINF:-1 tvg-id="" tvg-name="TELECINCO HD" tvg-logo="https://go4.pw/EUROPE/SPAIN/TELECINCOHD.png" group-title="TDT",TELECINCO HD
 http://adfmedya.space:80/P3T11MQ/XUM8GY7/1359921
-#EXTINF:-1 tvg-id="" tvg-name="TELECINCO SD" tvg-logo="https://go4.pw/EUROPE/SPAIN/TELECINCOHD.png" group-title="TDT ESPAÑA VIP",TELECINCO SD
+#EXTINF:-1 tvg-id="" tvg-name="TELECINCO SD" tvg-logo="https://go4.pw/EUROPE/SPAIN/TELECINCOHD.png" group-title="TDT",TELECINCO SD
 http://adfmedya.space:80/P3T11MQ/XUM8GY7/1359922
-#EXTINF:-1 tvg-id="" tvg-name="LA SEXTA FHD" tvg-logo="https://go4.pw/EUROPE/SPAIN/LASEXTAHD.png" group-title="TDT ESPAÑA VIP",LA SEXTA FHD
+#EXTINF:-1 tvg-id="" tvg-name="LA SEXTA FHD" tvg-logo="https://go4.pw/EUROPE/SPAIN/LASEXTAHD.png" group-title="TDT",LA SEXTA FHD
 http://adfmedya.space:80/P3T11MQ/XUM8GY7/1359924
-#EXTINF:-1 tvg-id="" tvg-name="LA SEXTA HEVC" tvg-logo="https://go4.pw/EUROPE/SPAIN/LASEXTAHD.png" group-title="TDT ESPAÑA VIP",LA SEXTA HEVC
+#EXTINF:-1 tvg-id="" tvg-name="LA SEXTA HEVC" tvg-logo="https://go4.pw/EUROPE/SPAIN/LASEXTAHD.png" group-title="TDT",LA SEXTA HEVC
 http://adfmedya.space:80/P3T11MQ/XUM8GY7/1359923
-#EXTINF:-1 tvg-id="" tvg-name="LA SEXTA HD" tvg-logo="https://go4.pw/EUROPE/SPAIN/LASEXTAHD.png" group-title="TDT ESPAÑA VIP",LA SEXTA HD
+#EXTINF:-1 tvg-id="" tvg-name="LA SEXTA HD" tvg-logo="https://go4.pw/EUROPE/SPAIN/LASEXTAHD.png" group-title="TDT",LA SEXTA HD
 http://adfmedya.space:80/P3T11MQ/XUM8GY7/1359925
-#EXTINF:-1 tvg-id="" tvg-name="LA SEXTA SD" tvg-logo="https://go4.pw/EUROPE/SPAIN/LASEXTAHD.png" group-title="TDT ESPAÑA VIP",LA SEXTA SD
+#EXTINF:-1 tvg-id="" tvg-name="LA SEXTA SD" tvg-logo="https://go4.pw/EUROPE/SPAIN/LASEXTAHD.png" group-title="TDT",LA SEXTA SD
 http://adfmedya.space:80/P3T11MQ/XUM8GY7/1359926
-#EXTINF:-1 tvg-id="" tvg-name="LA SÉPTIMA FHD" tvg-logo="https://go4.pw/SPAIN/LASÉPTIMA1.png" group-title="TDT ESPAÑA VIP",LA SÉPTIMA FHD
+#EXTINF:-1 tvg-id="" tvg-name="LA SÉPTIMA FHD" tvg-logo="https://go4.pw/SPAIN/LASÉPTIMA1.png" group-title="TDT",LA SÉPTIMA FHD
 http://adfmedya.space:80/P3T11MQ/XUM8GY7/1513612
-#EXTINF:-1 tvg-id="" tvg-name="LA SÉPTIMA HD" tvg-logo="https://go4.pw/SPAIN/LASÉPTIMA1.png" group-title="TDT ESPAÑA VIP",LA SÉPTIMA HD
+#EXTINF:-1 tvg-id="" tvg-name="LA SÉPTIMA HD" tvg-logo="https://go4.pw/SPAIN/LASÉPTIMA1.png" group-title="TDT",LA SÉPTIMA HD
 http://adfmedya.space:80/P3T11MQ/XUM8GY7/1513613
-#EXTINF:-1 tvg-id="" tvg-name="LA SÉPTIMA SD" tvg-logo="https://go4.pw/SPAIN/LASÉPTIMA1.png" group-title="TDT ESPAÑA VIP",LA SÉPTIMA SD
+#EXTINF:-1 tvg-id="" tvg-name="LA SÉPTIMA SD" tvg-logo="https://go4.pw/SPAIN/LASÉPTIMA1.png" group-title="TDT",LA SÉPTIMA SD
 http://adfmedya.space:80/P3T11MQ/XUM8GY7/1513614
-#EXTINF:-1 tvg-id="" tvg-name="SEVILLA TV HD" tvg-logo="https://go4.pw/SPAIN/sevilla.png" group-title="TDT ESPAÑA VIP",SEVILLA TV HD
+#EXTINF:-1 tvg-id="" tvg-name="SEVILLA TV HD" tvg-logo="https://go4.pw/SPAIN/sevilla.png" group-title="TDT",SEVILLA TV HD
 http://adfmedya.space:80/P3T11MQ/XUM8GY7/1359927
-#EXTINF:-1 tvg-id="" tvg-name="R. MADRID TV FHD" tvg-logo="https://go4.pw/SPAIN/realmadrid.png" group-title="TDT ESPAÑA VIP",R. MADRID TV FHD
+#EXTINF:-1 tvg-id="" tvg-name="R. MADRID TV FHD" tvg-logo="https://go4.pw/SPAIN/realmadrid.png" group-title="TDT",R. MADRID TV FHD
 http://adfmedya.space:80/P3T11MQ/XUM8GY7/1359928
-#EXTINF:-1 tvg-id="" tvg-name="R. MADRID TV HD" tvg-logo="https://go4.pw/SPAIN/realmadrid.png" group-title="TDT ESPAÑA VIP",R. MADRID TV HD
+#EXTINF:-1 tvg-id="" tvg-name="R. MADRID TV HD" tvg-logo="https://go4.pw/SPAIN/realmadrid.png" group-title="TDT",R. MADRID TV HD
 http://adfmedya.space:80/P3T11MQ/XUM8GY7/1359929
-#EXTINF:-1 tvg-id="" tvg-name="R. MADRID TV SD" tvg-logo="https://go4.pw/SPAIN/realmadrid.png" group-title="TDT ESPAÑA VIP",R. MADRID TV SD
+#EXTINF:-1 tvg-id="" tvg-name="R. MADRID TV SD" tvg-logo="https://go4.pw/SPAIN/realmadrid.png" group-title="TDT",R. MADRID TV SD
 http://adfmedya.space:80/P3T11MQ/XUM8GY7/1359930
-#EXTINF:-1 tvg-id="" tvg-name="CANAL SUR ANDALUCIA FHD" tvg-logo="https://go4.pw/EUROPE/SPAIN/CANALSUR.png" group-title="TDT ESPAÑA VIP",CANAL SUR ANDALUCIA FHD
+#EXTINF:-1 tvg-id="" tvg-name="CANAL SUR ANDALUCIA FHD" tvg-logo="https://go4.pw/EUROPE/SPAIN/CANALSUR.png" group-title="TDT",CANAL SUR ANDALUCIA FHD
 http://adfmedya.space:80/P3T11MQ/XUM8GY7/1359931
-#EXTINF:-1 tvg-id="" tvg-name="CANAL SUR ANDALUCIA HD" tvg-logo="https://go4.pw/EUROPE/SPAIN/CANALSUR.png" group-title="TDT ESPAÑA VIP",CANAL SUR ANDALUCIA HD
+#EXTINF:-1 tvg-id="" tvg-name="CANAL SUR ANDALUCIA HD" tvg-logo="https://go4.pw/EUROPE/SPAIN/CANALSUR.png" group-title="TDT",CANAL SUR ANDALUCIA HD
 http://adfmedya.space:80/P3T11MQ/XUM8GY7/1359932
-#EXTINF:-1 tvg-id="" tvg-name="CANAL SUR ANDALUCIA SD" tvg-logo="https://go4.pw/EUROPE/SPAIN/CANALSUR.png" group-title="TDT ESPAÑA VIP",CANAL SUR ANDALUCIA SD
+#EXTINF:-1 tvg-id="" tvg-name="CANAL SUR ANDALUCIA SD" tvg-logo="https://go4.pw/EUROPE/SPAIN/CANALSUR.png" group-title="TDT",CANAL SUR ANDALUCIA SD
 http://adfmedya.space:80/P3T11MQ/XUM8GY7/1359933
-#EXTINF:-1 tvg-id="" tvg-name="TV GALICIA HD" tvg-logo="https://go4.pw/SPAIN/TVGALICIA.png" group-title="TDT ESPAÑA VIP",TV GALICIA HD
+#EXTINF:-1 tvg-id="" tvg-name="TV GALICIA HD" tvg-logo="https://go4.pw/SPAIN/TVGALICIA.png" group-title="TDT",TV GALICIA HD
 http://adfmedya.space:80/P3T11MQ/XUM8GY7/1359934
-#EXTINF:-1 tvg-id="" tvg-name="CASTILLA LA MANCHA FHD" tvg-logo="https://go4.pw/SPAIN/CMM_TV.png" group-title="TDT ESPAÑA VIP",CASTILLA LA MANCHA FHD
+#EXTINF:-1 tvg-id="" tvg-name="CASTILLA LA MANCHA FHD" tvg-logo="https://go4.pw/SPAIN/CMM_TV.png" group-title="TDT",CASTILLA LA MANCHA FHD
 http://adfmedya.space:80/P3T11MQ/XUM8GY7/1359935
-#EXTINF:-1 tvg-id="" tvg-name="CASTILLA LA MANCHA HD" tvg-logo="https://go4.pw/SPAIN/CMM_TV.png" group-title="TDT ESPAÑA VIP",CASTILLA LA MANCHA HD
+#EXTINF:-1 tvg-id="" tvg-name="CASTILLA LA MANCHA HD" tvg-logo="https://go4.pw/SPAIN/CMM_TV.png" group-title="TDT",CASTILLA LA MANCHA HD
 http://adfmedya.space:80/P3T11MQ/XUM8GY7/1359936
-#EXTINF:-1 tvg-id="" tvg-name="EXTREMADURA SAT FHD" tvg-logo="https://go4.pw/SPAIN/EXTREMADURA.png" group-title="TDT ESPAÑA VIP",EXTREMADURA SAT FHD
+#EXTINF:-1 tvg-id="" tvg-name="EXTREMADURA SAT FHD" tvg-logo="https://go4.pw/SPAIN/EXTREMADURA.png" group-title="TDT",EXTREMADURA SAT FHD
 http://adfmedya.space:80/P3T11MQ/XUM8GY7/1359937
-#EXTINF:-1 tvg-id="" tvg-name="EXTREMADURA SAT HD" tvg-logo="https://go4.pw/SPAIN/EXTREMADURA.png" group-title="TDT ESPAÑA VIP",EXTREMADURA SAT HD
+#EXTINF:-1 tvg-id="" tvg-name="EXTREMADURA SAT HD" tvg-logo="https://go4.pw/SPAIN/EXTREMADURA.png" group-title="TDT",EXTREMADURA SAT HD
 http://adfmedya.space:80/P3T11MQ/XUM8GY7/1359938
-#EXTINF:-1 tvg-id="" tvg-name="LA OTRA FHD" tvg-logo="https://go4.pw/SPAIN/OTRA.png" group-title="TDT ESPAÑA VIP",LA OTRA FHD
+#EXTINF:-1 tvg-id="" tvg-name="LA OTRA FHD" tvg-logo="https://go4.pw/SPAIN/OTRA.png" group-title="TDT",LA OTRA FHD
 http://adfmedya.space:80/P3T11MQ/XUM8GY7/1359939
-#EXTINF:-1 tvg-id="" tvg-name="LA OTRA HD" tvg-logo="https://go4.pw/SPAIN/OTRA.png" group-title="TDT ESPAÑA VIP",LA OTRA HD
+#EXTINF:-1 tvg-id="" tvg-name="LA OTRA HD" tvg-logo="https://go4.pw/SPAIN/OTRA.png" group-title="TDT",LA OTRA HD
 http://adfmedya.space:80/P3T11MQ/XUM8GY7/1359940
-#EXTINF:-1 tvg-id="" tvg-name="LA OTRA SD" tvg-logo="https://go4.pw/SPAIN/OTRA.png" group-title="TDT ESPAÑA VIP",LA OTRA SD
+#EXTINF:-1 tvg-id="" tvg-name="LA OTRA SD" tvg-logo="https://go4.pw/SPAIN/OTRA.png" group-title="TDT",LA OTRA SD
 http://adfmedya.space:80/P3T11MQ/XUM8GY7/1359941
-#EXTINF:-1 tvg-id="" tvg-name="TRECE TV FHD" tvg-logo="https://go4.pw/SPAIN/TRECETV.png" group-title="TDT ESPAÑA VIP",TRECE TV FHD
+#EXTINF:-1 tvg-id="" tvg-name="TRECE TV FHD" tvg-logo="https://go4.pw/SPAIN/TRECETV.png" group-title="TDT",TRECE TV FHD
 http://adfmedya.space:80/P3T11MQ/XUM8GY7/1359942
-#EXTINF:-1 tvg-id="" tvg-name="TRECE TV HD" tvg-logo="https://go4.pw/SPAIN/TRECETV.png" group-title="TDT ESPAÑA VIP",TRECE TV HD
+#EXTINF:-1 tvg-id="" tvg-name="TRECE TV HD" tvg-logo="https://go4.pw/SPAIN/TRECETV.png" group-title="TDT",TRECE TV HD
 http://adfmedya.space:80/P3T11MQ/XUM8GY7/1359943
-#EXTINF:-1 tvg-id="" tvg-name="TRECE TV SD" tvg-logo="https://go4.pw/SPAIN/TRECETV.png" group-title="TDT ESPAÑA VIP",TRECE TV SD
+#EXTINF:-1 tvg-id="" tvg-name="TRECE TV SD" tvg-logo="https://go4.pw/SPAIN/TRECETV.png" group-title="TDT",TRECE TV SD
 http://adfmedya.space:80/P3T11MQ/XUM8GY7/1359944
-#EXTINF:-1 tvg-id="" tvg-name="TV3 CATALUÑA FHD" tvg-logo="https://go4.pw/EUROPE/DENMARK/TV3.png" group-title="TDT ESPAÑA VIP",TV3 CATALUÑA FHD
+#EXTINF:-1 tvg-id="" tvg-name="TV3 CATALUÑA FHD" tvg-logo="https://go4.pw/EUROPE/DENMARK/TV3.png" group-title="TDT",TV3 CATALUÑA FHD
 http://adfmedya.space:80/P3T11MQ/XUM8GY7/1359945
-#EXTINF:-1 tvg-id="" tvg-name="TV3 CATALUÑA HD" tvg-logo="https://go4.pw/EUROPE/DENMARK/TV3.png" group-title="TDT ESPAÑA VIP",TV3 CATALUÑA HD
+#EXTINF:-1 tvg-id="" tvg-name="TV3 CATALUÑA HD" tvg-logo="https://go4.pw/EUROPE/DENMARK/TV3.png" group-title="TDT",TV3 CATALUÑA HD
 http://adfmedya.space:80/P3T11MQ/XUM8GY7/1359946
-#EXTINF:-1 tvg-id="" tvg-name="TV3 CATALUÑA SD" tvg-logo="https://go4.pw/EUROPE/DENMARK/TV3.png" group-title="TDT ESPAÑA VIP",TV3 CATALUÑA SD
+#EXTINF:-1 tvg-id="" tvg-name="TV3 CATALUÑA SD" tvg-logo="https://go4.pw/EUROPE/DENMARK/TV3.png" group-title="TDT",TV3 CATALUÑA SD
 http://adfmedya.space:80/P3T11MQ/XUM8GY7/1359947
-#EXTINF:-1 tvg-id="" tvg-name="CMM FHD" tvg-logo="https://go4.pw/SPAIN/CMM_TV.png" group-title="TDT ESPAÑA VIP",CMM FHD
+#EXTINF:-1 tvg-id="" tvg-name="CMM FHD" tvg-logo="https://go4.pw/SPAIN/CMM_TV.png" group-title="TDT",CMM FHD
 http://adfmedya.space:80/P3T11MQ/XUM8GY7/1359948
-#EXTINF:-1 tvg-id="" tvg-name="CMM HD" tvg-logo="https://go4.pw/SPAIN/CMM_TV.png" group-title="TDT ESPAÑA VIP",CMM HD
+#EXTINF:-1 tvg-id="" tvg-name="CMM HD" tvg-logo="https://go4.pw/SPAIN/CMM_TV.png" group-title="TDT",CMM HD
 http://adfmedya.space:80/P3T11MQ/XUM8GY7/1359949
-#EXTINF:-1 tvg-id="" tvg-name="CMM SD" tvg-logo="https://go4.pw/SPAIN/CMM_TV.png" group-title="TDT ESPAÑA VIP",CMM SD
+#EXTINF:-1 tvg-id="" tvg-name="CMM SD" tvg-logo="https://go4.pw/SPAIN/CMM_TV.png" group-title="TDT",CMM SD
 http://adfmedya.space:80/P3T11MQ/XUM8GY7/1359950
-#EXTINF:-1 tvg-id="" tvg-name="24 HORAS FHD" tvg-logo="https://go4.pw/EUROPE/SPAIN/CANA24HORAS.png" group-title="TDT ESPAÑA VIP",24 HORAS FHD
+#EXTINF:-1 tvg-id="" tvg-name="24 HORAS FHD" tvg-logo="https://go4.pw/EUROPE/SPAIN/CANA24HORAS.png" group-title="TDT",24 HORAS FHD
 http://adfmedya.space:80/P3T11MQ/XUM8GY7/1359951
-#EXTINF:-1 tvg-id="" tvg-name="24 HORAS HD" tvg-logo="https://go4.pw/EUROPE/SPAIN/CANA24HORAS.png" group-title="TDT ESPAÑA VIP",24 HORAS HD
+#EXTINF:-1 tvg-id="" tvg-name="24 HORAS HD" tvg-logo="https://go4.pw/EUROPE/SPAIN/CANA24HORAS.png" group-title="TDT",24 HORAS HD
 http://adfmedya.space:80/P3T11MQ/XUM8GY7/1359952
-#EXTINF:-1 tvg-id="" tvg-name="DBIKE FHD" tvg-logo="https://go4.pw/SPAIN/DBIKE.png" group-title="TDT ESPAÑA VIP",DBIKE FHD
+#EXTINF:-1 tvg-id="" tvg-name="DBIKE FHD" tvg-logo="https://go4.pw/SPAIN/DBIKE.png" group-title="TDT",DBIKE FHD
 http://adfmedya.space:80/P3T11MQ/XUM8GY7/1359953
-#EXTINF:-1 tvg-id="" tvg-name="DBIKE HD" tvg-logo="https://go4.pw/SPAIN/DBIKE.png" group-title="TDT ESPAÑA VIP",DBIKE HD
+#EXTINF:-1 tvg-id="" tvg-name="DBIKE HD" tvg-logo="https://go4.pw/SPAIN/DBIKE.png" group-title="TDT",DBIKE HD
 http://adfmedya.space:80/P3T11MQ/XUM8GY7/1359954
-#EXTINF:-1 tvg-id="" tvg-name="DBIKE SD" tvg-logo="https://go4.pw/SPAIN/DBIKE.png" group-title="TDT ESPAÑA VIP",DBIKE SD
+#EXTINF:-1 tvg-id="" tvg-name="DBIKE SD" tvg-logo="https://go4.pw/SPAIN/DBIKE.png" group-title="TDT",DBIKE SD
 http://adfmedya.space:80/P3T11MQ/XUM8GY7/1359955
-#EXTINF:-1 tvg-id="" tvg-name="ETB 1 HD" tvg-logo="https://go4.pw/SPAIN/ETB.png" group-title="TDT ESPAÑA VIP",ETB 1 HD
+#EXTINF:-1 tvg-id="" tvg-name="ETB 1 HD" tvg-logo="https://go4.pw/SPAIN/ETB.png" group-title="TDT",ETB 1 HD
 http://adfmedya.space:80/P3T11MQ/XUM8GY7/1359956
-#EXTINF:-1 tvg-id="" tvg-name="ETB 2 HD" tvg-logo="https://go4.pw/SPAIN/ETB2.png" group-title="TDT ESPAÑA VIP",ETB 2 HD
+#EXTINF:-1 tvg-id="" tvg-name="ETB 2 HD" tvg-logo="https://go4.pw/SPAIN/ETB2.png" group-title="TDT",ETB 2 HD
 http://adfmedya.space:80/P3T11MQ/XUM8GY7/1359957
-#EXTINF:-1 tvg-id="" tvg-name="ARAGON TV" tvg-logo="https://go4.pw/EUROPE/SPAIN/ARAGON.png" group-title="TDT ESPAÑA VIP",ARAGON TV
+#EXTINF:-1 tvg-id="" tvg-name="ARAGON TV" tvg-logo="https://go4.pw/EUROPE/SPAIN/ARAGON.png" group-title="TDT",ARAGON TV
 http://adfmedya.space:80/P3T11MQ/XUM8GY7/1359958
-#EXTINF:-1 tvg-id="" tvg-name="ARAGON TV INT SD" tvg-logo="https://go4.pw/EUROPE/SPAIN/ARAGON.png" group-title="TDT ESPAÑA VIP",ARAGON TV INT SD
+#EXTINF:-1 tvg-id="" tvg-name="ARAGON TV INT SD" tvg-logo="https://go4.pw/EUROPE/SPAIN/ARAGON.png" group-title="TDT",ARAGON TV INT SD
 http://adfmedya.space:80/P3T11MQ/XUM8GY7/1359959
-#EXTINF:-1 tvg-id="" tvg-name="VINX TV ASTURIAS FHD" tvg-logo="https://go4.pw/SPAIN/VINX.png" group-title="TDT ESPAÑA VIP",VINX TV ASTURIAS FHD
+#EXTINF:-1 tvg-id="" tvg-name="VINX TV ASTURIAS FHD" tvg-logo="https://go4.pw/SPAIN/VINX.png" group-title="TDT",VINX TV ASTURIAS FHD
 http://adfmedya.space:80/P3T11MQ/XUM8GY7/1359960
-#EXTINF:-1 tvg-id="" tvg-name="U-BEAT FHD" tvg-logo="https://go4.pw/SPAIN/ubeat.png" group-title="TDT ESPAÑA VIP",U-BEAT FHD
+#EXTINF:-1 tvg-id="" tvg-name="U-BEAT FHD" tvg-logo="https://go4.pw/SPAIN/ubeat.png" group-title="TDT",U-BEAT FHD
 http://adfmedya.space:80/P3T11MQ/XUM8GY7/1359961
-#EXTINF:-1 tvg-id="" tvg-name="FRANCE 24 ES FHD" tvg-logo="https://go4.pw/AFRICA/CANAL+/France24.png" group-title="TDT ESPAÑA VIP",FRANCE 24 ES FHD
+#EXTINF:-1 tvg-id="" tvg-name="FRANCE 24 ES FHD" tvg-logo="https://go4.pw/AFRICA/CANAL+/France24.png" group-title="TDT",FRANCE 24 ES FHD
 http://adfmedya.space:80/P3T11MQ/XUM8GY7/1359962
-#EXTINF:-1 tvg-id="" tvg-name="EL PAIS TV FHD" tvg-logo="https://go4.pw/SPAIN/PAIS.png" group-title="TDT ESPAÑA VIP",EL PAIS TV FHD
+#EXTINF:-1 tvg-id="" tvg-name="EL PAIS TV FHD" tvg-logo="https://go4.pw/SPAIN/PAIS.png" group-title="TDT",EL PAIS TV FHD
 http://adfmedya.space:80/P3T11MQ/XUM8GY7/1359963
-#EXTINF:-1 tvg-id="" tvg-name="EL CONFEDENCIAL TV FHD" tvg-logo="https://go4.pw/SPAIN/CONFEDENCIAL.png" group-title="TDT ESPAÑA VIP",EL CONFEDENCIAL TV FHD
+#EXTINF:-1 tvg-id="" tvg-name="EL CONFEDENCIAL TV FHD" tvg-logo="https://go4.pw/SPAIN/CONFEDENCIAL.png" group-title="TDT",EL CONFEDENCIAL TV FHD
 http://adfmedya.space:80/P3T11MQ/XUM8GY7/1359964
-#EXTINF:-1 tvg-id="" tvg-name="CGTN ESPANHOL FHD" tvg-logo="https://go4.pw/EUROPE/SWEDEN/CGTN.png" group-title="TDT ESPAÑA VIP",CGTN ESPANHOL FHD
+#EXTINF:-1 tvg-id="" tvg-name="CGTN ESPANHOL FHD" tvg-logo="https://go4.pw/EUROPE/SWEDEN/CGTN.png" group-title="TDT",CGTN ESPANHOL FHD
 http://adfmedya.space:80/P3T11MQ/XUM8GY7/1359965
-#EXTINF:-1 tvg-id="" tvg-name="DW EN ESPAÑOL FHD" tvg-logo="https://go4.pw/INDONESIA/DW1.png" group-title="TDT ESPAÑA VIP",DW EN ESPAÑOL FHD
+#EXTINF:-1 tvg-id="" tvg-name="DW EN ESPAÑOL FHD" tvg-logo="https://go4.pw/INDONESIA/DW1.png" group-title="TDT",DW EN ESPAÑOL FHD
 http://adfmedya.space:80/P3T11MQ/XUM8GY7/1359966
-#EXTINF:-1 tvg-id="" tvg-name="CUBAVISION SD" tvg-logo="https://go4.pw/LATINO/CUBAVISION.png" group-title="TDT ESPAÑA VIP",CUBAVISION SD
+#EXTINF:-1 tvg-id="" tvg-name="CUBAVISION SD" tvg-logo="https://go4.pw/LATINO/CUBAVISION.png" group-title="TDT",CUBAVISION SD
 http://adfmedya.space:80/P3T11MQ/XUM8GY7/1359967
-#EXTINF:-1 tvg-id="" tvg-name="BETIS TV SD" tvg-logo="https://go4.pw/SPAIN/BETIS.png" group-title="TDT ESPAÑA VIP",BETIS TV SD
+#EXTINF:-1 tvg-id="" tvg-name="BETIS TV SD" tvg-logo="https://go4.pw/SPAIN/BETIS.png" group-title="TDT",BETIS TV SD
 http://adfmedya.space:80/P3T11MQ/XUM8GY7/1359968
-#EXTINF:-1 tvg-id="" tvg-name="EL CLUB DE LA COMEDIA SD" tvg-logo="https://go4.pw/SPAIN/COMEDIA.png" group-title="TDT ESPAÑA VIP",EL CLUB DE LA COMEDIA SD
+#EXTINF:-1 tvg-id="" tvg-name="EL CLUB DE LA COMEDIA SD" tvg-logo="https://go4.pw/SPAIN/COMEDIA.png" group-title="TDT",EL CLUB DE LA COMEDIA SD
 http://adfmedya.space:80/P3T11MQ/XUM8GY7/1359969
-#EXTINF:-1 tvg-id="" tvg-name="13 TV SD" tvg-logo="https://go4.pw/SPAIN/13tv.png" group-title="TDT ESPAÑA VIP",13 TV SD
+#EXTINF:-1 tvg-id="" tvg-name="13 TV SD" tvg-logo="https://go4.pw/SPAIN/13tv.png" group-title="TDT",13 TV SD
 http://adfmedya.space:80/P3T11MQ/XUM8GY7/1359970
-#EXTINF:-1 tvg-id="" tvg-name="NEGOCIOS TV HD" tvg-logo="https://go4.pw/SPAIN/NEGOCIOS.png" group-title="TDT ESPAÑA VIP",NEGOCIOS TV HD
+#EXTINF:-1 tvg-id="" tvg-name="NEGOCIOS TV HD" tvg-logo="https://go4.pw/SPAIN/NEGOCIOS.png" group-title="TDT",NEGOCIOS TV HD
 http://adfmedya.space:80/P3T11MQ/XUM8GY7/1359971
-#EXTINF:-1 tvg-id="" tvg-name="CANAL PARLAMENTO SD" tvg-logo="https://go4.pw/SPAIN/CANAL_MALAGA.png" group-title="TDT ESPAÑA VIP",CANAL PARLAMENTO SD
+#EXTINF:-1 tvg-id="" tvg-name="CANAL PARLAMENTO SD" tvg-logo="https://go4.pw/SPAIN/CANAL_MALAGA.png" group-title="TDT",CANAL PARLAMENTO SD
 http://adfmedya.space:80/P3T11MQ/XUM8GY7/1359972
 
 
@@ -166,8 +163,7 @@ http://adfmedya.space:80/P3T11MQ/XUM8GY7/1359972
 
 
 
-#EXTINF:-1 tvg-id="" tvg-name="##### ES - M.BALONCESTO #####" tvg-logo="https://go4.pw/EUROPE/SPAIN/SPAIN.png" group-title="DEPORTES",##### ES - M.BALONCESTO #####
-http://adfmedya.space:80/P3T11MQ/XUM8GY7/1150145
+
 #EXTINF:-1 tvg-id="" tvg-name="MOVISTAR BALONCESTO 1 FHD" tvg-logo="https://go4.pw/SPAIN/MOVISTAR.png" group-title="DEPORTES",MOVISTAR BALONCESTO 1 FHD
 http://adfmedya.space:80/P3T11MQ/XUM8GY7/1501808
 #EXTINF:-1 tvg-id="" tvg-name="MOVISTAR BALONCESTO 2 FHD" tvg-logo="https://go4.pw/SPAIN/MOVISTAR.png" group-title="DEPORTES",MOVISTAR BALONCESTO 2 FHD
@@ -179,47 +175,49 @@ http://adfmedya.space:80/P3T11MQ/XUM8GY7/1501811
 #EXTINF:-1 tvg-id="" tvg-name="MOVISTAR BALONCESTO 5 FHD" tvg-logo="https://go4.pw/SPAIN/MOVISTAR.png" group-title="DEPORTES",MOVISTAR BALONCESTO 5 FHD
 http://adfmedya.space:80/P3T11MQ/XUM8GY7/1501812
 
-#EXTINF:-1 tvg-id="" tvg-name="##### ES - M. LIGA DE CAMPEONES #####" tvg-logo="https://go4.pw/EUROPE/SPAIN/SPAIN.png" group-title="DEPORTES",##### ES - M. LIGA DE CAMPEONES #####
-http://adfmedya.space:80/P3T11MQ/XUM8GY7/1325118
-#EXTINF:-1 tvg-id="mligadecampeones1.es" tvg-name="M. LIGA DE CAMPEONES 1 FHD" tvg-logo="https://go4.pw/SPAIN/LCAMPEON.png" group-title="DEPORTES",M. LIGA DE CAMPEONES 1 FHD
+
+
+#EXTINF:-1 tvg-id="mligadecampeones1.es" tvg-name="M. LIGA DE CAMPEONES FHD" tvg-logo="https://go4.pw/SPAIN/LCAMPEON.png" group-title="FUTBOL",M. LIGA DE CAMPEONES 1 FHD
 http://adfmedya.space:80/P3T11MQ/XUM8GY7/1027138
-#EXTINF:-1 tvg-id="mligadecampeones.es" tvg-name="M. LIGA DE CAMPEONES 1 HEVC" tvg-logo="https://go4.pw/SPAIN/LCAMPEON.png" group-title="DEPORTES",M. LIGA DE CAMPEONES 1 HEVC
+#EXTINF:-1 tvg-id="mligadecampeones.es" tvg-name="M. LIGA DE CAMPEONES HEVC" tvg-logo="https://go4.pw/SPAIN/LCAMPEON.png" group-title="FUTBOL",M. LIGA DE CAMPEONES 1 HEVC
 http://adfmedya.space:80/P3T11MQ/XUM8GY7/390110
-#EXTINF:-1 tvg-id="mligadecampeones1.es" tvg-name="M. LIGA DE CAMPEONES 1 HD" tvg-logo="https://go4.pw/SPAIN/LCAMPEON.png" group-title="DEPORTES",M. LIGA DE CAMPEONES 1 HD
+#EXTINF:-1 tvg-id="mligadecampeones1.es" tvg-name="M. LIGA DE CAMPEONES HD" tvg-logo="https://go4.pw/SPAIN/LCAMPEON.png" group-title="FUTBOL",M. LIGA DE CAMPEONES 1 HD
 http://adfmedya.space:80/P3T11MQ/XUM8GY7/1027137
-#EXTINF:-1 tvg-id="mligadecampeones2.es" tvg-name="M. LIGA DE CAMPEONES 2 FHD" tvg-logo="https://go4.pw/SPAIN/LCAMPEON.png" group-title="DEPORTES",M. LIGA DE CAMPEONES 2 FHD
+#EXTINF:-1 tvg-id="mligadecampeones2.es" tvg-name="M. LIGA DE CAMPEONES 2 FHD" tvg-logo="https://go4.pw/SPAIN/LCAMPEON.png" group-title="FUTBOL",M. LIGA DE CAMPEONES 2 FHD
 http://adfmedya.space:80/P3T11MQ/XUM8GY7/1140861
-#EXTINF:-1 tvg-id="mligadecampeones2.es" tvg-name="M. LIGA DE CAMPEONES 2 HD" tvg-logo="https://go4.pw/SPAIN/LCAMPEON.png" group-title="DEPORTES",M. LIGA DE CAMPEONES 2 HD
+#EXTINF:-1 tvg-id="mligadecampeones2.es" tvg-name="M. LIGA DE CAMPEONES 2 HD" tvg-logo="https://go4.pw/SPAIN/LCAMPEON.png" group-title="FUTBOL",M. LIGA DE CAMPEONES 2 HD
 http://adfmedya.space:80/P3T11MQ/XUM8GY7/1027139
-#EXTINF:-1 tvg-id="" tvg-name="M. LIGA DE CAMPEONES 3 FHD" tvg-logo="https://go4.pw/SPAIN/LCAMPEON.png" group-title="DEPORTES",M. LIGA DE CAMPEONES 3 FHD
+#EXTINF:-1 tvg-id="" tvg-name="M. LIGA DE CAMPEONES 3 FHD" tvg-logo="https://go4.pw/SPAIN/LCAMPEON.png" group-title="FUTBOL",M. LIGA DE CAMPEONES 3 FHD
 http://adfmedya.space:80/P3T11MQ/XUM8GY7/1027141
-#EXTINF:-1 tvg-id="mligadecampeones3.es" tvg-name="M. LIGA DE CAMPEONES 3 HEVC" tvg-logo="https://go4.pw/SPAIN/LCAMPEON.png" group-title="DEPORTES",M. LIGA DE CAMPEONES 3 HEVC
+#EXTINF:-1 tvg-id="mligadecampeones3.es" tvg-name="M. LIGA DE CAMPEONES 3 HEVC" tvg-logo="https://go4.pw/SPAIN/LCAMPEON.png" group-title="FUTBOL",M. LIGA DE CAMPEONES 3 HEVC
 http://adfmedya.space:80/P3T11MQ/XUM8GY7/390111
-#EXTINF:-1 tvg-id="" tvg-name="M. LIGA DE CAMPEONES 3 HD" tvg-logo="https://go4.pw/SPAIN/LCAMPEON.png" group-title="DEPORTES",M. LIGA DE CAMPEONES 3 HD
+#EXTINF:-1 tvg-id="" tvg-name="M. LIGA DE CAMPEONES 3 HD" tvg-logo="https://go4.pw/SPAIN/LCAMPEON.png" group-title="FUTBOL",M. LIGA DE CAMPEONES 3 HD
 http://adfmedya.space:80/P3T11MQ/XUM8GY7/1027140
-#EXTINF:-1 tvg-id="mligadecampeones4.es" tvg-name="M. LIGA DE CAMPEONES 4 FHD" tvg-logo="https://go4.pw/SPAIN/LCAMPEON.png" group-title="DEPORTES",M. LIGA DE CAMPEONES 4 FHD
+#EXTINF:-1 tvg-id="mligadecampeones4.es" tvg-name="M. LIGA DE CAMPEONES 4 FHD" tvg-logo="https://go4.pw/SPAIN/LCAMPEON.png" group-title="FUTBOL",M. LIGA DE CAMPEONES 4 FHD
 http://adfmedya.space:80/P3T11MQ/XUM8GY7/1027144
-#EXTINF:-1 tvg-id="mligadecampeones4.es" tvg-name="M. LIGA DE CAMPEONES 4 HEVC" tvg-logo="https://go4.pw/SPAIN/LCAMPEON.png" group-title="DEPORTES",M. LIGA DE CAMPEONES 4 HEVC
+#EXTINF:-1 tvg-id="mligadecampeones4.es" tvg-name="M. LIGA DE CAMPEONES 4 HEVC" tvg-logo="https://go4.pw/SPAIN/LCAMPEON.png" group-title="FUTBOL",M. LIGA DE CAMPEONES 4 HEVC
 http://adfmedya.space:80/P3T11MQ/XUM8GY7/390112
-#EXTINF:-1 tvg-id="mligadecampeones4.es" tvg-name="M. LIGA DE CAMPEONES 4 HD" tvg-logo="https://go4.pw/SPAIN/LCAMPEON.png" group-title="DEPORTES",M. LIGA DE CAMPEONES 4 HD
+#EXTINF:-1 tvg-id="mligadecampeones4.es" tvg-name="M. LIGA DE CAMPEONES 4 HD" tvg-logo="https://go4.pw/SPAIN/LCAMPEON.png" group-title="FUTBOL",M. LIGA DE CAMPEONES 4 HD
 http://adfmedya.space:80/P3T11MQ/XUM8GY7/1027143
-#EXTINF:-1 tvg-id="" tvg-name="M. LIGA DE CAMPEONES 5 FHD" tvg-logo="https://go4.pw/SPAIN/LCAMPEON.png" group-title="DEPORTES",M. LIGA DE CAMPEONES 5 FHD
+#EXTINF:-1 tvg-id="" tvg-name="M. LIGA DE CAMPEONES 5 FHD" tvg-logo="https://go4.pw/SPAIN/LCAMPEON.png" group-title="FUTBOL",M. LIGA DE CAMPEONES 5 FHD
 http://adfmedya.space:80/P3T11MQ/XUM8GY7/1027146
-#EXTINF:-1 tvg-id="" tvg-name="M. LIGA DE CAMPEONES 5 HD" tvg-logo="https://go4.pw/SPAIN/LCAMPEON.png" group-title="DEPORTES",M. LIGA DE CAMPEONES 5 HD
+#EXTINF:-1 tvg-id="" tvg-name="M. LIGA DE CAMPEONES 5 HD" tvg-logo="https://go4.pw/SPAIN/LCAMPEON.png" group-title="FUTBOL",M. LIGA DE CAMPEONES 5 HD
 http://adfmedya.space:80/P3T11MQ/XUM8GY7/1027145
-#EXTINF:-1 tvg-id="" tvg-name="M. LIGA DE CAMPEONES 7 HD" tvg-logo="https://go4.pw/SPAIN/LCAMPEON.png" group-title="DEPORTES",M. LIGA DE CAMPEONES 7 HD
+#EXTINF:-1 tvg-id="" tvg-name="M. LIGA DE CAMPEONES 7 HD" tvg-logo="https://go4.pw/SPAIN/LCAMPEON.png" group-title="FUTBOL",M. LIGA DE CAMPEONES 7 HD
 http://adfmedya.space:80/P3T11MQ/XUM8GY7/1027149
-#EXTINF:-1 tvg-id="" tvg-name="M. LIGA DE CAMPEONES 8 HD" tvg-logo="https://go4.pw/SPAIN/LCAMPEON.png" group-title="DEPORTES",M. LIGA DE CAMPEONES 8 HD
+#EXTINF:-1 tvg-id="" tvg-name="M. LIGA DE CAMPEONES 8 HD" tvg-logo="https://go4.pw/SPAIN/LCAMPEON.png" group-title="FUTBOL",M. LIGA DE CAMPEONES 8 HD
 http://adfmedya.space:80/P3T11MQ/XUM8GY7/1027150
-#EXTINF:-1 tvg-id="" tvg-name="M. LIGA DE CAMPEONES 9 HD" tvg-logo="https://go4.pw/SPAIN/LCAMPEON.png" group-title="DEPORTES",M. LIGA DE CAMPEONES 9 HD
+#EXTINF:-1 tvg-id="" tvg-name="M. LIGA DE CAMPEONES 9 HD" tvg-logo="https://go4.pw/SPAIN/LCAMPEON.png" group-title="FUTBOL",M. LIGA DE CAMPEONES 9 HD
 http://adfmedya.space:80/P3T11MQ/XUM8GY7/390114
-#EXTINF:-1 tvg-id="" tvg-name="M. LIGA DE CAMPEONES 13 FHD" tvg-logo="https://go4.pw/SPAIN/LCAMPEON.png" group-title="DEPORTES",M. LIGA DE CAMPEONES 13 FHD
+#EXTINF:-1 tvg-id="" tvg-name="M. LIGA DE CAMPEONES 13 FHD" tvg-logo="https://go4.pw/SPAIN/LCAMPEON.png" group-title="FUTBOL",M. LIGA DE CAMPEONES 13 FHD
 http://adfmedya.space:80/P3T11MQ/XUM8GY7/1150960
-#EXTINF:-1 tvg-id="" tvg-name="##### ES - M. DEPORTES #####" tvg-logo="https://go4.pw/EUROPE/SPAIN/SPAIN.png" group-title="DEPORTES",##### ES - M. DEPORTES #####
-http://adfmedya.space:80/P3T11MQ/XUM8GY7/1325123
-#EXTINF:-1 tvg-id="mdeportes1.es" tvg-name="M. DEPORTES 1 FHD" tvg-logo="https://go4.pw/SPAIN/DEPORTES.png" group-title="DEPORTES",M. DEPORTES 1 FHD
+
+
+
+
+#EXTINF:-1 tvg-id="mdeportes1.es" tvg-name="M. DEPORTES FHD" tvg-logo="https://go4.pw/SPAIN/DEPORTES.png" group-title="DEPORTES",M. DEPORTES FHD
 http://adfmedya.space:80/P3T11MQ/XUM8GY7/1140852
-#EXTINF:-1 tvg-id="mdeportes1.es" tvg-name="M. DEPORTES 1 HD" tvg-logo="https://go4.pw/SPAIN/DEPORTES.png" group-title="DEPORTES",M. DEPORTES 1 HD
+#EXTINF:-1 tvg-id="mdeportes1.es" tvg-name="M. DEPORTES HD" tvg-logo="https://go4.pw/SPAIN/DEPORTES.png" group-title="DEPORTES",M. DEPORTES HD
 http://adfmedya.space:80/P3T11MQ/XUM8GY7/1027128
 #EXTINF:-1 tvg-id="mdeportes1.es" tvg-name="M. DEPORTES HD" tvg-logo="https://go4.pw/SPAIN/DEPORTES.png" group-title="DEPORTES",M. DEPORTES HD
 http://adfmedya.space:80/P3T11MQ/XUM8GY7/1027127
@@ -247,12 +245,16 @@ http://adfmedya.space:80/P3T11MQ/XUM8GY7/1027133
 http://adfmedya.space:80/P3T11MQ/XUM8GY7/1052774
 #EXTINF:-1 tvg-id="mdeportes7.es" tvg-name="M. DEPORTES 7 HD" tvg-logo="https://go4.pw/SPAIN/DEPORTES.png" group-title="DEPORTES",M. DEPORTES 7 HD
 http://adfmedya.space:80/P3T11MQ/XUM8GY7/1027134
-#EXTINF:-1 tvg-id="" tvg-name="##### ES - M. CLÁSICOS #####" tvg-logo="https://go4.pw/EUROPE/SPAIN/SPAIN.png" group-title="DEPORTES",##### ES - M. CLÁSICOS #####
-http://adfmedya.space:80/P3T11MQ/XUM8GY7/1325144
+
+
+
+
 #EXTINF:-1 tvg-id="movistarclasicos.es" tvg-name="M. CLÁSICOS FHD" tvg-logo="https://go4.pw/SPAIN/CLÁSICOS.png" group-title="DEPORTES",M. CLÁSICOS FHD
 http://adfmedya.space:80/P3T11MQ/XUM8GY7/1029312
-#EXTINF:-1 tvg-id="" tvg-name="##### ES - 1° FEDERACION #####" tvg-logo="https://go4.pw/EUROPE/SPAIN/SPAIN.png" group-title="DEPORTES",##### ES - 1° FEDERACION #####
-http://adfmedya.space:80/P3T11MQ/XUM8GY7/1376030
+
+
+
+
 #EXTINF:-1 tvg-id="" tvg-name="1 FEDERACION FHD (MOVISTAR+)" tvg-logo="https://go4.pw/SPAIN/1FEDERACION.png" group-title="DEPORTES",1 FEDERACION FHD (MOVISTAR+)
 http://adfmedya.space:80/P3T11MQ/XUM8GY7/1376031
 #EXTINF:-1 tvg-id="" tvg-name="1 FEDERACION FHD (LALIGA+)" tvg-logo="https://go4.pw/SPAIN/1FEDERACION.png" group-title="DEPORTES",1 FEDERACION FHD (LALIGA+)
@@ -261,62 +263,55 @@ http://adfmedya.space:80/P3T11MQ/XUM8GY7/1376032
 http://adfmedya.space:80/P3T11MQ/XUM8GY7/1376033
 #EXTINF:-1 tvg-id="" tvg-name="1 FEDERACION SD" tvg-logo="https://go4.pw/SPAIN/1FEDERACION.png" group-title="DEPORTES",1 FEDERACION SD
 http://adfmedya.space:80/P3T11MQ/XUM8GY7/1376034
-#EXTINF:-1 tvg-id="" tvg-name="##### ES - M. DOCUMENTALES  #####" tvg-logo="https://go4.pw/EUROPE/SPAIN/SPAIN.png" group-title="DEPORTES",##### ES - M. DOCUMENTALES  #####
-http://adfmedya.space:80/P3T11MQ/XUM8GY7/1325143
-#EXTINF:-1 tvg-id="mplusdocumentales.es" tvg-name="M. DOCUMENTALES FHD" tvg-logo="https://go4.pw/SPAIN/DOCUMENTALES.png" group-title="DEPORTES",M. DOCUMENTALES FHD
+
+
+#EXTINF:-1 tvg-id="mplusdocumentales.es" tvg-name="M. DOCUMENTALES FHD" tvg-logo="https://go4.pw/SPAIN/DOCUMENTALES.png" group-title="DOCUMENTALES",M. DOCUMENTALES FHD
 http://adfmedya.space:80/P3T11MQ/XUM8GY7/1029311
-#EXTINF:-1 tvg-id="" tvg-name="##### ES - M. FUTBO #####" tvg-logo="https://go4.pw/EUROPE/SPAIN/SPAIN.png" group-title="DEPORTES",##### ES - M. FUTBO #####
-http://adfmedya.space:80/P3T11MQ/XUM8GY7/1325238
-#EXTINF:-1 tvg-id="" tvg-name="M. FUTBOL FHD" tvg-logo="https://go4.pw/SPAIN/MOVISTARf.png" group-title="DEPORTES",M. FUTBOL FHD
+
+#EXTINF:-1 tvg-id="" tvg-name="M. FUTBOL FHD" tvg-logo="https://go4.pw/SPAIN/MOVISTARf.png" group-title="FUTBOL",M. FUTBOL FHD
 http://adfmedya.space:80/P3T11MQ/XUM8GY7/591080
-#EXTINF:-1 tvg-id="" tvg-name="##### ES - M. COPA AMERICA #####" tvg-logo="https://go4.pw/EUROPE/SPAIN/SPAIN.png" group-title="DEPORTES",##### ES - M. COPA AMERICA #####
-http://adfmedya.space:80/P3T11MQ/XUM8GY7/1325206
-#EXTINF:-1 tvg-id="" tvg-name="M .COPA AMERICA 1 HEVC" tvg-logo="https://go4.pw/SPAIN/AMERICA1.png" group-title="DEPORTES",M .COPA AMERICA 1 HEVC
+
+
+#EXTINF:-1 tvg-id="" tvg-name="M .COPA AMERICA 1 HEVC" tvg-logo="https://go4.pw/SPAIN/AMERICA1.png" group-title="FUTBOL",M .COPA AMERICA 1 HEVC
 http://adfmedya.space:80/P3T11MQ/XUM8GY7/923180
-#EXTINF:-1 tvg-id="" tvg-name="M. COPA AMERICA 2 HEVC" tvg-logo="https://go4.pw/SPAIN/AMERICA1.png" group-title="DEPORTES",M. COPA AMERICA 2 HEVC
+#EXTINF:-1 tvg-id="" tvg-name="M. COPA AMERICA 2 HEVC" tvg-logo="https://go4.pw/SPAIN/AMERICA1.png" group-title="FUTBOL",M. COPA AMERICA 2 HEVC
 http://adfmedya.space:80/P3T11MQ/XUM8GY7/923179
-#EXTINF:-1 tvg-id="" tvg-name="##### ES - M. GOLF #####" tvg-logo="https://go4.pw/EUROPE/SPAIN/SPAIN.png" group-title="DEPORTES",##### ES - M. GOLF #####
-http://adfmedya.space:80/P3T11MQ/XUM8GY7/1325134
+
+
 #EXTINF:-1 tvg-id="movistargolf.es" tvg-name="M. GOLF HD" tvg-logo="https://go4.pw/SPAIN/golfm.png " group-title="DEPORTES",M. GOLF HD
 http://adfmedya.space:80/P3T11MQ/XUM8GY7/76708
 #EXTINF:-1 tvg-id="movistargolf2.es" tvg-name="M. GOLF 2 FHD" tvg-logo="https://go4.pw/SPAIN/golfm.png" group-title="DEPORTES",M. GOLF 2 FHD
 http://adfmedya.space:80/P3T11MQ/XUM8GY7/848925
 #EXTINF:-1 tvg-id="movistargolf2.es" tvg-name="M. GOLF 2 HD" tvg-logo="https://go4.pw/SPAIN/golfm.png" group-title="DEPORTES",M. GOLF 2 HD
 http://adfmedya.space:80/P3T11MQ/XUM8GY7/1027114
-#EXTINF:-1 tvg-id="" tvg-name="##### ES - M. PLUS+ #####" tvg-logo="https://go4.pw/EUROPE/SPAIN/SPAIN.png" group-title="DEPORTES",##### ES - M. PLUS+ #####
-http://adfmedya.space:80/P3T11MQ/XUM8GY7/1325205
-#EXTINF:-1 tvg-id="movistarplus.es" tvg-name="M. PLUS+ HD" tvg-logo="https://go4.pw/SPAIN/MOVISTAR.png" group-title="DEPORTES",M. PLUS+ HD
+
+
+#EXTINF:-1 tvg-id="movistarplus.es" tvg-name="M. PLUS+ HD" tvg-logo="https://go4.pw/SPAIN/MOVISTAR.png" group-title="FUTBOL",M. PLUS+ HD
 http://adfmedya.space:80/P3T11MQ/XUM8GY7/1027103
-#EXTINF:-1 tvg-id="" tvg-name="##### ES - M. ELLAS #V #####" tvg-logo="https://go4.pw/EUROPE/SPAIN/SPAIN.png" group-title="DEPORTES",##### ES - M. ELLAS #V #####
-http://adfmedya.space:80/P3T11MQ/XUM8GY7/1325186
+
 #EXTINF:-1 tvg-id="mplusellasv.es" tvg-name="M. ELLAS #V HD" tvg-logo="https://go4.pw/SPAIN/el.png" group-title="DEPORTES",M. ELLAS #V HD
 http://adfmedya.space:80/P3T11MQ/XUM8GY7/1027115
-#EXTINF:-1 tvg-id="" tvg-name="##### ES - M. SUPER CUPA #####" tvg-logo="https://go4.pw/EUROPE/SPAIN/SPAIN.png" group-title="DEPORTES",##### ES - M. SUPER CUPA #####
-http://adfmedya.space:80/P3T11MQ/XUM8GY7/1325145
-#EXTINF:-1 tvg-id="" tvg-name="M. SUPER CUPA SD" tvg-logo="https://go4.pw/SPAIN/CUPA.png" group-title="DEPORTES",M. SUPER CUPA SD
-http://adfmedya.space:80/P3T11MQ/XUM8GY7/584556
-#EXTINF:-1 tvg-id="" tvg-name="##### ES - LALIGA HYPERMOTION #####" tvg-logo="https://go4.pw/EUROPE/SPAIN/SPAIN.png" group-title="DEPORTES",##### ES - LALIGA HYPERMOTION #####
-http://adfmedya.space:80/P3T11MQ/XUM8GY7/1319201
-#EXTINF:-1 tvg-id="mlaligahypermotion.es" tvg-name="LALIGA HYPERMOTION 1 FHD" tvg-logo="https://go4.pw/SPAIN/HYPERMOTION.png" group-title="DEPORTES",LALIGA HYPERMOTION 1 FHD
+
+
+#EXTINF:-1 tvg-id="mlaligahypermotion.es" tvg-name="LALIGA HYPERMOTION 1 FHD" tvg-logo="https://go4.pw/SPAIN/HYPERMOTION.png" group-title="FUTBOL",LALIGA HYPERMOTION FHD
 http://adfmedya.space:80/P3T11MQ/XUM8GY7/497654
-#EXTINF:-1 tvg-id="mlaligahypermotion.es" tvg-name="LALIGA HYPERMOTION 1 HEVC" tvg-logo="https://go4.pw/SPAIN/HYPERMOTION.png" group-title="DEPORTES",LALIGA HYPERMOTION 1 HEVC
+#EXTINF:-1 tvg-id="mlaligahypermotion.es" tvg-name="LALIGA HYPERMOTION 1 HEVC" tvg-logo="https://go4.pw/SPAIN/HYPERMOTION.png" group-title="FUTBOL",LALIGA HYPERMOTION HEVC
 http://adfmedya.space:80/P3T11MQ/XUM8GY7/497651
-#EXTINF:-1 tvg-id="mlaligahypermotion2.es" tvg-name="LALIGA HYPERMOTION 2 FHD" tvg-logo="https://go4.pw/SPAIN/HYPERMOTION.png" group-title="DEPORTES",LALIGA HYPERMOTION 2 FHD
+#EXTINF:-1 tvg-id="mlaligahypermotion2.es" tvg-name="LALIGA HYPERMOTION 2 FHD" tvg-logo="https://go4.pw/SPAIN/HYPERMOTION.png" group-title="FUTBOL",LALIGA HYPERMOTION 2 FHD
 http://adfmedya.space:80/P3T11MQ/XUM8GY7/591767
-#EXTINF:-1 tvg-id="mlaligahypermotion2.es" tvg-name="LALIGA HYPERMOTION 2 HEVC" tvg-logo="https://go4.pw/SPAIN/HYPERMOTION.png" group-title="DEPORTES",LALIGA HYPERMOTION 2 HEVC
+#EXTINF:-1 tvg-id="mlaligahypermotion2.es" tvg-name="LALIGA HYPERMOTION 2 HEVC" tvg-logo="https://go4.pw/SPAIN/HYPERMOTION.png" group-title="FUTBOL",LALIGA HYPERMOTION 2 HEVC
 http://adfmedya.space:80/P3T11MQ/XUM8GY7/975900
-#EXTINF:-1 tvg-id="mlaligahypermotion2.es" tvg-name="LALIGA HYPERMOTION 2 HD" tvg-logo="https://go4.pw/SPAIN/HYPERMOTION.png" group-title="DEPORTES",LALIGA HYPERMOTION 2 HD
+#EXTINF:-1 tvg-id="mlaligahypermotion2.es" tvg-name="LALIGA HYPERMOTION 2 HD" tvg-logo="https://go4.pw/SPAIN/HYPERMOTION.png" group-title="FUTBOL",LALIGA HYPERMOTION 2 HD
 http://adfmedya.space:80/P3T11MQ/XUM8GY7/1027116
-#EXTINF:-1 tvg-id="mlaligahypermotion3.es" tvg-name="LALIGA HYPERMOTION 3 FHD" tvg-logo="https://go4.pw/SPAIN/HYPERMOTION.png" group-title="DEPORTES",LALIGA HYPERMOTION 3 FHD
+#EXTINF:-1 tvg-id="mlaligahypermotion3.es" tvg-name="LALIGA HYPERMOTION 3 FHD" tvg-logo="https://go4.pw/SPAIN/HYPERMOTION.png" group-title="FUTBOL",LALIGA HYPERMOTION 3 FHD
 http://adfmedya.space:80/P3T11MQ/XUM8GY7/975901
-#EXTINF:-1 tvg-id="" tvg-name="##### ES - MOVISTAR COPA DEL REY ##### " tvg-logo="https://go4.pw/EUROPE/SPAIN/SPAIN.png" group-title="DEPORTES",##### ES - MOVISTAR COPA DEL REY ##### 
-http://adfmedya.space:80/P3T11MQ/XUM8GY7/1345911
-#EXTINF:-1 tvg-id="" tvg-name="MOVISTAR COPA DEL REY FHD" tvg-logo="https://go4.pw/SPAIN/copadelrey.png" group-title="DEPORTES",MOVISTAR COPA DEL REY FHD
+
+
+#EXTINF:-1 tvg-id="" tvg-name="MOVISTAR COPA DEL REY FHD" tvg-logo="https://go4.pw/SPAIN/copadelrey.png" group-title="FUTBOL",MOVISTAR COPA DEL REY FHD
 http://adfmedya.space:80/P3T11MQ/XUM8GY7/1345897
-#EXTINF:-1 tvg-id="" tvg-name="MOVISTAR COPA DEL REY HD" tvg-logo="https://go4.pw/SPAIN/copadelrey.png" group-title="DEPORTES",MOVISTAR COPA DEL REY HD
+#EXTINF:-1 tvg-id="" tvg-name="MOVISTAR COPA DEL REY HD" tvg-logo="https://go4.pw/SPAIN/copadelrey.png" group-title="FUTBOL",MOVISTAR COPA DEL REY HD
 http://adfmedya.space:80/P3T11MQ/XUM8GY7/1345898
-#EXTINF:-1 tvg-id="barcatv.es" tvg-name="##### ES - DEPORTES #####" tvg-logo="https://go4.pw/EUROPE/SPAIN/SPAIN.png" group-title="DEPORTES",##### ES - DEPORTES #####
-http://adfmedya.space:80/P3T11MQ/XUM8GY7/21322
+
 #EXTINF:-1 tvg-id="" tvg-name="BEIN SPORTS Ñ FHD" tvg-logo="https://go4.pw/SPAIN/SPORTS.png" group-title="DEPORTES",BEIN SPORTS Ñ FHD
 http://adfmedya.space:80/P3T11MQ/XUM8GY7/1029422
 #EXTINF:-1 tvg-id="" tvg-name="BEIN SPORTS EXTRA Ñ FHD" tvg-logo="https://go4.pw/SPAIN/EXTRA.png" group-title="DEPORTES",BEIN SPORTS EXTRA Ñ FHD
@@ -343,11 +338,13 @@ http://adfmedya.space:80/P3T11MQ/XUM8GY7/151588
 http://adfmedya.space:80/P3T11MQ/XUM8GY7/309439
 #EXTINF:-1 tvg-id="vamos.es" tvg-name="#VAMOS SD" tvg-logo="https://go4.pw/EUROPE/SPAIN/%23VAMOS.png" group-title="DEPORTES",#VAMOS SD
 http://adfmedya.space:80/P3T11MQ/XUM8GY7/1061269
+
 #EXTINF:-1 tvg-id="" tvg-name="TVGA HD" tvg-logo="https://go4.pw/SPAIN/TVGA.png" group-title="DOCUMENTAL",TVGA HD
 http://adfmedya.space:80/P3T11MQ/XUM8GY7/1124013
-#EXTINF:-1 tvg-id="" tvg-name="LA LIGA TV BAR HEVC" tvg-logo="https://go4.pw/SPAIN/LALIGATVBAR.png" group-title="DEPORTES",LA LIGA TV BAR HEVC
+
+#EXTINF:-1 tvg-id="" tvg-name="LA LIGA TV BAR HEVC" tvg-logo="https://go4.pw/SPAIN/LALIGATVBAR.png" group-title="FUTBOL",LA LIGA TV BAR HEVC
 http://adfmedya.space:80/P3T11MQ/XUM8GY7/1026644
-#EXTINF:-1 tvg-id="24horas.es" tvg-name="LA LIGA TV BAR HD" tvg-logo="https://go4.pw/SPAIN/LALIGATVBAR.png" group-title="DEPORTES",LA LIGA TV BAR HD
+#EXTINF:-1 tvg-id="24horas.es" tvg-name="LA LIGA TV BAR HD" tvg-logo="https://go4.pw/SPAIN/LALIGATVBAR.png" group-title="FUTBOL",LA LIGA TV BAR HD
 http://adfmedya.space:80/P3T11MQ/XUM8GY7/288868
 #EXTINF:-1 tvg-id="realmadridtv.es" tvg-name="R. MADRID TV HD" tvg-logo="https://go4.pw/SPAIN/realmadrid.png" group-title="DEPORTES",R. MADRID TV HD
 http://adfmedya.space:80/P3T11MQ/XUM8GY7/1027113
@@ -367,7 +364,7 @@ http://adfmedya.space:80/P3T11MQ/XUM8GY7/1061264
 http://adfmedya.space:80/P3T11MQ/XUM8GY7/1028836
 #EXTINF:-1 tvg-id="" tvg-name="RALLY TV (not 24/7) HD" tvg-logo="https://go4.pw/SPAIN/m2.png" group-title="DEPORTES",RALLY TV (not 24/7) HD
 http://adfmedya.space:80/P3T11MQ/XUM8GY7/1187707
-#EXTINF:-1 tvg-id="teledeporte.es" tvg-name="TELE DEPORTE HD" tvg-logo="https://go4.pw/EUROPE/SPAIN/TELEDEPORTE.png" group-title="DEPORTES",TELE DEPORTE HD
+#EXTINF:-1 tvg-id="teledeporte.es" tvg-name="TELE DEPORTE HD" tvg-logo="https://go4.pw/EUROPE/SPAIN/TELEDEPORTE.png" group-title="DEPORTES",TELEDEPORTE HD
 http://adfmedya.space:80/P3T11MQ/XUM8GY7/21291
 #EXTINF:-1 tvg-id="teledeporte.es" tvg-name="TELEDEPORTE FHD" tvg-logo="https://go4.pw/SPAIN/TDP.png" group-title="DEPORTES",TELEDEPORTE FHD
 http://adfmedya.space:80/P3T11MQ/XUM8GY7/1061353
@@ -601,159 +598,159 @@ http://adfmedya.space:80/P3T11MQ/XUM8GY7/390300
 http://adfmedya.space:80/P3T11MQ/XUM8GY7/390301
 #EXTINF:-1 tvg-id="" tvg-name="FEF TV  20 FHD (SOLO EVENTOS)" tvg-logo="https://go4.pw/SPAIN/fef.png" group-title="FEF TV",FEF TV  20 FHD (SOLO EVENTOS)
 http://adfmedya.space:80/P3T11MQ/XUM8GY7/390302
-#EXTINF:-1 tvg-id="" tvg-name="##### SP - SPAIN #####" tvg-logo="https://go4.pw/EUROPE/SPAIN/SPAIN.png" group-title="GENERAL",##### SP - SPAIN #####
+#EXTINF:-1 tvg-id="" tvg-name="##### SP - SPAIN #####" tvg-logo="https://go4.pw/EUROPE/SPAIN/SPAIN.png" group-title="TDT",##### SP - SPAIN #####
 http://adfmedya.space:80/P3T11MQ/XUM8GY7/63846
-#EXTINF:-1 tvg-id="ten.es" tvg-name="TEN FHD" tvg-logo="https://go4.pw/SPAIN/TEN0.png" group-title="GENERAL",TEN FHD
+#EXTINF:-1 tvg-id="ten.es" tvg-name="TEN FHD" tvg-logo="https://go4.pw/SPAIN/TEN0.png" group-title="TDT",TEN FHD
 http://adfmedya.space:80/P3T11MQ/XUM8GY7/975893
-#EXTINF:-1 tvg-id="" tvg-name="EWTN FHD" tvg-logo="https://go4.pw/SPAIN/ewtn.png" group-title="GENERAL",EWTN FHD
+#EXTINF:-1 tvg-id="" tvg-name="EWTN FHD" tvg-logo="https://go4.pw/SPAIN/ewtn.png" group-title="TDT",EWTN FHD
 http://adfmedya.space:80/P3T11MQ/XUM8GY7/975881
-#EXTINF:-1 tvg-id="" tvg-name="SURF CHANNEL FHD" tvg-logo="https://go4.pw/SPAIN/SURF.png" group-title="GENERAL",SURF CHANNEL FHD
+#EXTINF:-1 tvg-id="" tvg-name="SURF CHANNEL FHD" tvg-logo="https://go4.pw/SPAIN/SURF.png" group-title="TDT",SURF CHANNEL FHD
 http://adfmedya.space:80/P3T11MQ/XUM8GY7/975892
-#EXTINF:-1 tvg-id="" tvg-name="FDF FHD" tvg-logo="https://go4.pw/EUROPE/SPAIN/FDF.png" group-title="GENERAL",FDF FHD
+#EXTINF:-1 tvg-id="" tvg-name="FDF FHD" tvg-logo="https://go4.pw/EUROPE/SPAIN/FDF.png" group-title="TDT",FDF FHD
 http://adfmedya.space:80/P3T11MQ/XUM8GY7/975883
-#EXTINF:-1 tvg-id="" tvg-name="CANAL MÁLAGA HD" tvg-logo="https://go4.pw/SPAIN/MALAGA.png" group-title="GENERAL",CANAL MÁLAGA HD
+#EXTINF:-1 tvg-id="" tvg-name="CANAL MÁLAGA HD" tvg-logo="https://go4.pw/SPAIN/MALAGA.png" group-title="TDT",CANAL MÁLAGA HD
 http://adfmedya.space:80/P3T11MQ/XUM8GY7/662801
-#EXTINF:-1 tvg-id="" tvg-name="APUNT HD" tvg-logo="https://go4.pw/SPAIN/APUNT.png" group-title="GENERAL",APUNT HD
+#EXTINF:-1 tvg-id="" tvg-name="APUNT HD" tvg-logo="https://go4.pw/SPAIN/APUNT.png" group-title="AUTONOMICOS",APUNT HD
 http://adfmedya.space:80/P3T11MQ/XUM8GY7/330539
-#EXTINF:-1 tvg-id="classica.es" tvg-name="CLASSICA HD" tvg-logo="https://go4.pw/germany/23.png" group-title="GENERAL",CLASSICA HD
+#EXTINF:-1 tvg-id="classica.es" tvg-name="CLASSICA HD" tvg-logo="https://go4.pw/germany/23.png" group-title="AUTONOMICOS",CLASSICA HD
 http://adfmedya.space:80/P3T11MQ/XUM8GY7/662016
-#EXTINF:-1 tvg-id="" tvg-name="CAZAVISION HD" tvg-logo="https://go4.pw/SPAIN/CAZAVISION1.png" group-title="GENERAL",CAZAVISION HD
+#EXTINF:-1 tvg-id="" tvg-name="CAZAVISION HD" tvg-logo="https://go4.pw/SPAIN/CAZAVISION1.png" group-title="DOCUMENTALES",CAZAVISION HD
 http://adfmedya.space:80/P3T11MQ/XUM8GY7/1061203
-#EXTINF:-1 tvg-id="" tvg-name="KARAOKE 1 HD" tvg-logo="https://go4.pw/SPAIN/KARAOKE.png" group-title="EU | ES | RADIO",KARAOKE 1 HD
+#EXTINF:-1 tvg-id="" tvg-name="KARAOKE 1 HD" tvg-logo="https://go4.pw/SPAIN/KARAOKE.png" group-title="RADIO",KARAOKE 1 HD
 http://adfmedya.space:80/P3T11MQ/XUM8GY7/1027035
-#EXTINF:-1 tvg-id="" tvg-name="LANCELOT TV SD" tvg-logo="https://go4.pw/EUROPE/SPAIN/lancelot.png" group-title="GENERAL",LANCELOT TV SD
+#EXTINF:-1 tvg-id="" tvg-name="LANCELOT TV SD" tvg-logo="https://go4.pw/EUROPE/SPAIN/lancelot.png" group-title="AUTONOMICOS",LANCELOT TV SD
 http://adfmedya.space:80/P3T11MQ/XUM8GY7/662796
-#EXTINF:-1 tvg-id="telesur.es" tvg-name="TELESUR HD" tvg-logo="https://go4.pw/EUROPE/SPAIN/TeleSUR.png" group-title="GENERAL",TELESUR HD
+#EXTINF:-1 tvg-id="telesur.es" tvg-name="TELESUR HD" tvg-logo="https://go4.pw/EUROPE/SPAIN/TeleSUR.png" group-title="AUTONOMICOS",TELESUR HD
 http://adfmedya.space:80/P3T11MQ/XUM8GY7/690731
-#EXTINF:-1 tvg-id="tvgalicia.es" tvg-name="TV GALICIA HD" tvg-logo="https://go4.pw/SPAIN/TVGALICIA.png" group-title="GENERAL",TV GALICIA HD
+#EXTINF:-1 tvg-id="tvgalicia.es" tvg-name="TV GALICIA HD" tvg-logo="https://go4.pw/SPAIN/TVGALICIA.png" group-title="AUTONOMICOS",TV GALICIA HD
 http://adfmedya.space:80/P3T11MQ/XUM8GY7/662804
-#EXTINF:-1 tvg-id="" tvg-name="TELEVISIÓN DE GALICIA AMÉRICA SD" tvg-logo="https://go4.pw/SPAIN/TVGALICIA.png" group-title="GENERAL",TELEVISIÓN DE GALICIA AMÉRICA SD
+#EXTINF:-1 tvg-id="" tvg-name="TELEVISIÓN DE GALICIA AMÉRICA SD" tvg-logo="https://go4.pw/SPAIN/TVGALICIA.png" group-title="AUTONOMICOS",TELEVISIÓN DE GALICIA AMÉRICA SD
 http://adfmedya.space:80/P3T11MQ/XUM8GY7/662786
 #EXTINF:-1 tvg-id="" tvg-name="SOLIDARIA TV HD" tvg-logo="https://go4.pw/SPAIN/SOLIDARIA.png" group-title="MOVISTAR",SOLIDARIA TV HD
 http://adfmedya.space:80/P3T11MQ/XUM8GY7/1027508
-#EXTINF:-1 tvg-id="" tvg-name="CNN HD" tvg-logo="https://go4.pw/EUROPE/SPAIN/cnn.png" group-title="GENERAL",CNN HD
+#EXTINF:-1 tvg-id="" tvg-name="CNN HD" tvg-logo="https://go4.pw/EUROPE/SPAIN/cnn.png" group-title="NOTICIAS",CNN HD
 http://adfmedya.space:80/P3T11MQ/XUM8GY7/325429
-#EXTINF:-1 tvg-id="toros.es" tvg-name="TOROS HD" tvg-logo="https://go4.pw/EUROPE/SPAIN/TOROSHD.png" group-title="GENERAL",TOROS HD
+#EXTINF:-1 tvg-id="toros.es" tvg-name="TOROS HD" tvg-logo="https://go4.pw/EUROPE/SPAIN/TOROSHD.png" group-title="DOCUMENTALES",TOROS HD
 http://adfmedya.space:80/P3T11MQ/XUM8GY7/76703
-#EXTINF:-1 tvg-id="" tvg-name="SOPHIA TV SD" tvg-logo="https://go4.pw/EUROPE/ITALY/sophia.png" group-title="GENERAL",SOPHIA TV SD
+#EXTINF:-1 tvg-id="" tvg-name="SOPHIA TV SD" tvg-logo="https://go4.pw/EUROPE/ITALY/sophia.png" group-title="TDT",SOPHIA TV SD
 http://adfmedya.space:80/P3T11MQ/XUM8GY7/662788
-#EXTINF:-1 tvg-id="" tvg-name="#### ES - TDT ESPANA VIP ####" tvg-logo="https://go4.pw/EUROPE/SPAIN/SPAIN.png" group-title="GENERAL",#### ES - TDT ESPANA VIP ####
-http://adfmedya.space:80/P3T11MQ/XUM8GY7/1135755
-#EXTINF:-1 tvg-id="24horas.es" tvg-name="24 HORAS FHD" tvg-logo="https://go4.pw/EUROPE/SPAIN/CANA24HORAS.png" group-title="GENERAL",24 HORAS FHD
+
+
+#EXTINF:-1 tvg-id="24horas.es" tvg-name="24 HORAS FHD" tvg-logo="https://go4.pw/EUROPE/SPAIN/CANA24HORAS.png" group-title="NOTICIAS",24 HORAS FHD
 http://adfmedya.space:80/P3T11MQ/XUM8GY7/975871
-#EXTINF:-1 tvg-id="24horas.es" tvg-name="24 HORAS HD" tvg-logo="https://go4.pw/EUROPE/SPAIN/CANA24HORAS.png" group-title="GENERAL",24 HORAS HD
+#EXTINF:-1 tvg-id="24horas.es" tvg-name="24 HORAS HD" tvg-logo="https://go4.pw/EUROPE/SPAIN/CANA24HORAS.png" group-title="NOTICIAS",24 HORAS HD
 http://adfmedya.space:80/P3T11MQ/XUM8GY7/21360
-#EXTINF:-1 tvg-id="la1.es" tvg-name="LA 1 FHD◉" tvg-logo="https://go4.pw/SPAIN/LA_1_CATALUNA.png" group-title="GENERAL",LA 1 FHD◉
+#EXTINF:-1 tvg-id="la1.es" tvg-name="LA 1 FHD◉" tvg-logo="https://go4.pw/SPAIN/LA_1_CATALUNA.png" group-title="TDT",LA 1 FHD◉
 http://adfmedya.space:80/P3T11MQ/XUM8GY7/21367
-#EXTINF:-1 tvg-id="la2.es" tvg-name="LA 2 FHD◉" tvg-logo="https://go4.pw/EUROPE/SPAIN/LA2.png" group-title="GENERAL",LA 2 FHD◉
+#EXTINF:-1 tvg-id="la2.es" tvg-name="LA 2 FHD◉" tvg-logo="https://go4.pw/EUROPE/SPAIN/LA2.png" group-title="TDT",LA 2 FHD◉
 http://adfmedya.space:80/P3T11MQ/XUM8GY7/21366
-#EXTINF:-1 tvg-id="antena3.es" tvg-name="ANTENA 3 FHD◉" tvg-logo="https://go4.pw/EUROPE/SPAIN/ANTENA3HD.png" group-title="GENERAL",ANTENA 3 FHD◉
+#EXTINF:-1 tvg-id="antena3.es" tvg-name="ANTENA 3 FHD◉" tvg-logo="https://go4.pw/EUROPE/SPAIN/ANTENA3HD.png" group-title="TDT",ANTENA 3 FHD◉
 http://adfmedya.space:80/P3T11MQ/XUM8GY7/21364
-#EXTINF:-1 tvg-id="cuatro.es" tvg-name="CUATRO HEVC ◉" tvg-logo="https://go4.pw/SPAIN/cuatro.png" group-title="GENERAL",CUATRO HEVC ◉
+#EXTINF:-1 tvg-id="cuatro.es" tvg-name="CUATRO HEVC ◉" tvg-logo="https://go4.pw/SPAIN/cuatro.png" group-title="TDT",CUATRO HEVC ◉
 http://adfmedya.space:80/P3T11MQ/XUM8GY7/21363
-#EXTINF:-1 tvg-id="cuatro.es" tvg-name="CUATRO HD" tvg-logo="https://go4.pw/SPAIN/cuatro.png" group-title="GENERAL",CUATRO HD
+#EXTINF:-1 tvg-id="cuatro.es" tvg-name="CUATRO HD" tvg-logo="https://go4.pw/SPAIN/cuatro.png" group-title="TDT",CUATRO HD
 http://adfmedya.space:80/P3T11MQ/XUM8GY7/1061213
-#EXTINF:-1 tvg-id="telecinco.es" tvg-name="TELECINCO HD ◉" tvg-logo="https://go4.pw/EUROPE/SPAIN/TELECINCOHD.png" group-title="GENERAL",TELECINCO HD ◉
+#EXTINF:-1 tvg-id="telecinco.es" tvg-name="TELECINCO HD ◉" tvg-logo="https://go4.pw/EUROPE/SPAIN/TELECINCOHD.png" group-title="TDT",TELECINCO HD ◉
 http://adfmedya.space:80/P3T11MQ/XUM8GY7/21362
-#EXTINF:-1 tvg-id="telecinco.es" tvg-name="TELECINCO HD" tvg-logo="https://go4.pw/EUROPE/SPAIN/TELECINCOHD.png" group-title="GENERAL",TELECINCO HD
+#EXTINF:-1 tvg-id="telecinco.es" tvg-name="TELECINCO HD" tvg-logo="https://go4.pw/EUROPE/SPAIN/TELECINCOHD.png" group-title="TDT",TELECINCO HD
 http://adfmedya.space:80/P3T11MQ/XUM8GY7/1061212
-#EXTINF:-1 tvg-id="lasexta.es" tvg-name="LA SEXTA FHD◉" tvg-logo="https://go4.pw/EUROPE/SPAIN/LASEXTAHD.png" group-title="GENERAL",LA SEXTA FHD◉
+#EXTINF:-1 tvg-id="lasexta.es" tvg-name="LA SEXTA FHD◉" tvg-logo="https://go4.pw/EUROPE/SPAIN/LASEXTAHD.png" group-title="TDT",LA SEXTA FHD◉
 http://adfmedya.space:80/P3T11MQ/XUM8GY7/21365
-#EXTINF:-1 tvg-id="lasexta.es" tvg-name="LA SEXTA HEVC" tvg-logo="https://go4.pw/EUROPE/SPAIN/LASEXTAHD.png" group-title="GENERAL",LA SEXTA HEVC
+#EXTINF:-1 tvg-id="lasexta.es" tvg-name="LA SEXTA HEVC" tvg-logo="https://go4.pw/EUROPE/SPAIN/LASEXTAHD.png" group-title="TDT",LA SEXTA HEVC
 http://adfmedya.space:80/P3T11MQ/XUM8GY7/1061211
-#EXTINF:-1 tvg-id="lasexta.es" tvg-name="LA SEXTA HD" tvg-logo="https://go4.pw/EUROPE/SPAIN/LASEXTAHD.png" group-title="GENERAL",LA SEXTA HD
+#EXTINF:-1 tvg-id="lasexta.es" tvg-name="LA SEXTA HD" tvg-logo="https://go4.pw/EUROPE/SPAIN/LASEXTAHD.png" group-title="TDT",LA SEXTA HD
 http://adfmedya.space:80/P3T11MQ/XUM8GY7/1140842
-#EXTINF:-1 tvg-id="natgeowild.fr" tvg-name="LA SÉPTIMA FHD" tvg-logo="https://go4.pw/SPAIN/LASÉPTIMA1.png" group-title="GENERAL",LA SÉPTIMA FHD
+#EXTINF:-1 tvg-id="natgeowild.fr" tvg-name="LA SÉPTIMA FHD" tvg-logo="https://go4.pw/SPAIN/LASÉPTIMA1.png" group-title="TDT",LA SÉPTIMA FHD
 http://adfmedya.space:80/P3T11MQ/XUM8GY7/57058
-#EXTINF:-1 tvg-id="realmadridtv.es" tvg-name="REAL MADRID TV FHD" tvg-logo="https://go4.pw/SPAIN/realmadrid.png" group-title="GENERAL",REAL MADRID TV FHD
+#EXTINF:-1 tvg-id="realmadridtv.es" tvg-name="REAL MADRID TV FHD" tvg-logo="https://go4.pw/SPAIN/realmadrid.png" group-title="Deportes",REAL MADRID TV FHD
 http://adfmedya.space:80/P3T11MQ/XUM8GY7/977974
-#EXTINF:-1 tvg-id="realmadridtv.es" tvg-name="REAL MADRID TV HD" tvg-logo="https://go4.pw/SPAIN/realmadrid.png" group-title="GENERAL",REAL MADRID TV HD
+#EXTINF:-1 tvg-id="realmadridtv.es" tvg-name="REAL MADRID TV HD" tvg-logo="https://go4.pw/SPAIN/realmadrid.png" group-title="Deportes",REAL MADRID TV HD
 http://adfmedya.space:80/P3T11MQ/XUM8GY7/1029281
-#EXTINF:-1 tvg-id="realmadridtv.es" tvg-name="REAL MADRID TV SD" tvg-logo="https://go4.pw/SPAIN/realmadrid.png" group-title="GENERAL",REAL MADRID TV SD
+#EXTINF:-1 tvg-id="realmadridtv.es" tvg-name="REAL MADRID TV SD" tvg-logo="https://go4.pw/SPAIN/realmadrid.png" group-title="Deportes",REAL MADRID TV SD
 http://adfmedya.space:80/P3T11MQ/XUM8GY7/1061343
-#EXTINF:-1 tvg-id="" tvg-name="BETIS TV HD" tvg-logo="https://go4.pw/SPAIN/BETIS.png" group-title="GENERAL",BETIS TV HD
+#EXTINF:-1 tvg-id="" tvg-name="BETIS TV HD" tvg-logo="https://go4.pw/SPAIN/BETIS.png" group-title="DEPORTES",BETIS TV HD
 http://adfmedya.space:80/P3T11MQ/XUM8GY7/1029700
-#EXTINF:-1 tvg-id="etb1.es" tvg-name="ETB 1 HD" tvg-logo="https://go4.pw/SPAIN/ETB.png" group-title="GENERAL",ETB 1 HD
+#EXTINF:-1 tvg-id="etb1.es" tvg-name="ETB 1 HD" tvg-logo="https://go4.pw/SPAIN/ETB.png" group-title="AUTONOMICOS",ETB 1 HD
 http://adfmedya.space:80/P3T11MQ/XUM8GY7/1023790
-#EXTINF:-1 tvg-id="etb2.es" tvg-name="ETB 2 HD" tvg-logo="https://go4.pw/SPAIN/ETB2.png" group-title="GENERAL",ETB 2 HD
+#EXTINF:-1 tvg-id="etb2.es" tvg-name="ETB 2 HD" tvg-logo="https://go4.pw/SPAIN/ETB2.png" group-title="AUTONOMICOS",ETB 2 HD
 http://adfmedya.space:80/P3T11MQ/XUM8GY7/1029431
-#EXTINF:-1 tvg-id="canalsur.es" tvg-name="CANAL SUR ANDALUCÍA FHD" tvg-logo="https://go4.pw/EUROPE/SPAIN/CANALSUR.png" group-title="GENERAL",CANAL SUR ANDALUCÍA FHD
+#EXTINF:-1 tvg-id="canalsur.es" tvg-name="CANAL SUR ANDALUCÍA FHD" tvg-logo="https://go4.pw/EUROPE/SPAIN/CANALSUR.png" group-title="AUTONOMICOS",CANAL SUR ANDALUCÍA FHD
 http://adfmedya.space:80/P3T11MQ/XUM8GY7/21329
-#EXTINF:-1 tvg-id="canalsurandalucia.es" tvg-name="CANAL SUR ANDALUCÍA TV HD" tvg-logo="https://go4.pw/EUROPE/SPAIN/CANALSUR.png" group-title="GENERAL",CANAL SUR ANDALUCÍA TV HD
+#EXTINF:-1 tvg-id="canalsurandalucia.es" tvg-name="CANAL SUR ANDALUCÍA TV HD" tvg-logo="https://go4.pw/EUROPE/SPAIN/CANALSUR.png" group-title="AUTONOMICOS",CANAL SUR ANDALUCÍA TV HD
 http://adfmedya.space:80/P3T11MQ/XUM8GY7/1027568
-#EXTINF:-1 tvg-id="canalsurandalucia.es" tvg-name="CANAL SUR ANDALUCIA 2 HD " tvg-logo="https://go4.pw/SPAIN/ANDALUCIA.png" group-title="GENERAL",CANAL SUR ANDALUCIA 2 HD 
+#EXTINF:-1 tvg-id="canalsurandalucia.es" tvg-name="CANAL SUR ANDALUCIA 2 HD " tvg-logo="https://go4.pw/SPAIN/ANDALUCIA.png" group-title="AUTONOMICOS",CANAL SUR ANDALUCIA 2 HD 
 http://adfmedya.space:80/P3T11MQ/XUM8GY7/1061352
-#EXTINF:-1 tvg-id="laotra.es" tvg-name="LA OTRA FHD" tvg-logo="https://go4.pw/SPAIN/OTRA.png" group-title="GENERAL",LA OTRA FHD
+#EXTINF:-1 tvg-id="laotra.es" tvg-name="LA OTRA FHD" tvg-logo="https://go4.pw/SPAIN/OTRA.png" group-title="AUTONOMICOS",LA OTRA FHD
 http://adfmedya.space:80/P3T11MQ/XUM8GY7/975887
-#EXTINF:-1 tvg-id="laotra.es" tvg-name="LA OTRA HD " tvg-logo="https://go4.pw/SPAIN/OTRA.png" group-title="GENERAL",LA OTRA HD 
+#EXTINF:-1 tvg-id="laotra.es" tvg-name="LA OTRA HD " tvg-logo="https://go4.pw/SPAIN/OTRA.png" group-title="AUTONOMICOS",LA OTRA HD 
 http://adfmedya.space:80/P3T11MQ/XUM8GY7/1061349
-#EXTINF:-1 tvg-id="laotra.es" tvg-name="LA OTRA SD" tvg-logo="https://go4.pw/SPAIN/OTRA.png" group-title="GENERAL",LA OTRA SD
+#EXTINF:-1 tvg-id="laotra.es" tvg-name="LA OTRA SD" tvg-logo="https://go4.pw/SPAIN/OTRA.png" group-title="TDT",LA OTRA SD
 http://adfmedya.space:80/P3T11MQ/XUM8GY7/1061350
-#EXTINF:-1 tvg-id="13tv.es" tvg-name="TRECETV FHD" tvg-logo="https://go4.pw/SPAIN/TRECETV.png" group-title="GENERAL",TRECETV FHD
+#EXTINF:-1 tvg-id="13tv.es" tvg-name="TRECETV FHD" tvg-logo="https://go4.pw/SPAIN/TRECETV.png" group-title="TDT",TRECE TV FHD
 http://adfmedya.space:80/P3T11MQ/XUM8GY7/975894
-#EXTINF:-1 tvg-id="tv3cat.es" tvg-name="TV3 CATALAN HD" tvg-logo="https://go4.pw/SPAIN/TV33.png" group-title="GENERAL",TV3 CATALAN HD
+#EXTINF:-1 tvg-id="tv3cat.es" tvg-name="TV3 CATALAN HD" tvg-logo="https://go4.pw/SPAIN/TV33.png" group-title="AUTONOMICOS",TV3 CATALAN HD
 http://adfmedya.space:80/P3T11MQ/XUM8GY7/309442
-#EXTINF:-1 tvg-id="" tvg-name="NEGOCIOS TV HD" tvg-logo="https://go4.pw/SPAIN/NEGOCIOS.png" group-title="GENERAL",NEGOCIOS TV HD
+#EXTINF:-1 tvg-id="" tvg-name="NEGOCIOS TV HD" tvg-logo="https://go4.pw/SPAIN/NEGOCIOS.png" group-title="TDT",NEGOCIOS TV HD
 http://adfmedya.space:80/P3T11MQ/XUM8GY7/1061257
-#EXTINF:-1 tvg-id="" tvg-name="DBIKE FHD" tvg-logo="https://go4.pw/SPAIN/DBIKE.png" group-title="GENERAL",DBIKE FHD
+#EXTINF:-1 tvg-id="" tvg-name="DBIKE FHD" tvg-logo="https://go4.pw/SPAIN/DBIKE.png" group-title="DEPORTES",DBIKE FHD
 http://adfmedya.space:80/P3T11MQ/XUM8GY7/975878
-#EXTINF:-1 tvg-id="" tvg-name="DBIKE HD" tvg-logo="https://go4.pw/SPAIN/DBIKE.png" group-title="GENERAL",DBIKE HD
+#EXTINF:-1 tvg-id="" tvg-name="DBIKE HD" tvg-logo="https://go4.pw/SPAIN/DBIKE.png" group-title="DEPORTES",DBIKE HD
 http://adfmedya.space:80/P3T11MQ/XUM8GY7/1061250
-#EXTINF:-1 tvg-id="" tvg-name="DBIKE SD" tvg-logo="https://go4.pw/SPAIN/DBIKE.png" group-title="GENERAL",DBIKE SD
+#EXTINF:-1 tvg-id="" tvg-name="DBIKE SD" tvg-logo="https://go4.pw/SPAIN/DBIKE.png" group-title="DEPORTES",DBIKE SD
 http://adfmedya.space:80/P3T11MQ/XUM8GY7/1061251
-#EXTINF:-1 tvg-id="canalextremadura.es" tvg-name="EXTREMADURA TV FHD" tvg-logo="https://go4.pw/SPAIN/EXTREMADURA.png" group-title="GENERAL",EXTREMADURA TV FHD
+#EXTINF:-1 tvg-id="canalextremadura.es" tvg-name="EXTREMADURA TV FHD" tvg-logo="https://go4.pw/SPAIN/EXTREMADURA.png" group-title="AUTONOMICOS",EXTREMADURA TV FHD
 http://adfmedya.space:80/P3T11MQ/XUM8GY7/975882
-#EXTINF:-1 tvg-id="canalextremadura.es" tvg-name="EXTREMADURA TV HD" tvg-logo="https://go4.pw/SPAIN/EXTREMADURA.png" group-title="GENERAL",EXTREMADURA TV HD
+#EXTINF:-1 tvg-id="canalextremadura.es" tvg-name="EXTREMADURA TV HD" tvg-logo="https://go4.pw/SPAIN/EXTREMADURA.png" group-title="AUTONOMICOS",EXTREMADURA TV HD
 http://adfmedya.space:80/P3T11MQ/XUM8GY7/1027567
-#EXTINF:-1 tvg-id="" tvg-name="EL CONFEDENCIAL TV FHD" tvg-logo="https://go4.pw/SPAIN/CONFEDENCIAL.png" group-title="GENERAL",EL CONFEDENCIAL TV FHD
+#EXTINF:-1 tvg-id="" tvg-name="EL CONFEDENCIAL TV FHD" tvg-logo="https://go4.pw/SPAIN/CONFEDENCIAL.png" group-title="NOTICIAS",EL CONFEDENCIAL TV FHD
 http://adfmedya.space:80/P3T11MQ/XUM8GY7/1061258
-#EXTINF:-1 tvg-id="" tvg-name="VINX TV ASTURIAS HD " tvg-logo="https://go4.pw/SPAIN/VINX.png" group-title="GENERAL",VINX TV ASTURIAS HD 
+#EXTINF:-1 tvg-id="" tvg-name="VINX TV ASTURIAS HD " tvg-logo="https://go4.pw/SPAIN/VINX.png" group-title="AUTONOMICOS",VINX TV ASTURIAS HD 
 http://adfmedya.space:80/P3T11MQ/XUM8GY7/1061346
-#EXTINF:-1 tvg-id="" tvg-name="DW EN ESPAÑOL HD" tvg-logo="https://go4.pw/INDONESIA/DW1.png" group-title="GENERAL",DW EN ESPAÑOL HD
+#EXTINF:-1 tvg-id="" tvg-name="DW EN ESPAÑOL HD" tvg-logo="https://go4.pw/INDONESIA/DW1.png" group-title="TDT",DW EN ESPAÑOL HD
 http://adfmedya.space:80/P3T11MQ/XUM8GY7/1061259
-#EXTINF:-1 tvg-id="" tvg-name="FRANCE 24 ES HD" tvg-logo="https://go4.pw/AFRICA/CANAL+/France24.png" group-title="GENERAL",FRANCE 24 ES HD
+#EXTINF:-1 tvg-id="" tvg-name="FRANCE 24 ES HD" tvg-logo="https://go4.pw/AFRICA/CANAL+/France24.png" group-title="NOTICIAS",FRANCE 24 ES HD
 http://adfmedya.space:80/P3T11MQ/XUM8GY7/1061365
-#EXTINF:-1 tvg-id="" tvg-name="El PAIS TV HD " tvg-logo="https://go4.pw/SPAIN/PAIS.png" group-title="GENERAL",El PAIS TV HD 
+#EXTINF:-1 tvg-id="" tvg-name="El PAIS TV HD " tvg-logo="https://go4.pw/SPAIN/PAIS.png" group-title="NOTICIAS",El PAIS TV HD 
 http://adfmedya.space:80/P3T11MQ/XUM8GY7/1061236
-#EXTINF:-1 tvg-id="" tvg-name="##### ES - LOCALES #####" tvg-logo="https://go4.pw/EUROPE/SPAIN/SPAIN.png" group-title="GENERAL",##### ES - LOCALES #####
-http://adfmedya.space:80/P3T11MQ/XUM8GY7/662808
-#EXTINF:-1 tvg-id="tv3cat.es" tvg-name="TV3 FHD" tvg-logo="https://go4.pw/SPAIN/TV33.png" group-title="GENERAL",TV3 FHD
+
+
+#EXTINF:-1 tvg-id="tv3cat.es" tvg-name="TV3 FHD" tvg-logo="https://go4.pw/SPAIN/TV33.png" group-title="AUTONOMICOS",TV3 FHD
 http://adfmedya.space:80/P3T11MQ/XUM8GY7/975895
-#EXTINF:-1 tvg-id="tv3cat.es" tvg-name="TV3 HEVC" tvg-logo="https://go4.pw/SPAIN/TV33.png" group-title="GENERAL",TV3 HEVC
+#EXTINF:-1 tvg-id="tv3cat.es" tvg-name="TV3 HEVC" tvg-logo="https://go4.pw/SPAIN/TV33.png" group-title="AUTONOMICOS",TV3 HEVC
 http://adfmedya.space:80/P3T11MQ/XUM8GY7/1027514
-#EXTINF:-1 tvg-id="telemadrid.es" tvg-name="TELE MADRID FHD" tvg-logo="https://go4.pw/SPAIN/telem.png" group-title="GENERAL",TELE MADRID FHD
+#EXTINF:-1 tvg-id="telemadrid.es" tvg-name="TELE MADRID FHD" tvg-logo="https://go4.pw/SPAIN/telem.png" group-title="AUTONOMICOS",TELE MADRID FHD
 http://adfmedya.space:80/P3T11MQ/XUM8GY7/1061348
-#EXTINF:-1 tvg-id="" tvg-name="7 ANDALUCIA FHD" tvg-logo="https://go4.pw/SPAIN/ANDALUCIA.png" group-title="GENERAL",7 ANDALUCIA FHD
+#EXTINF:-1 tvg-id="" tvg-name="7 ANDALUCIA FHD" tvg-logo="https://go4.pw/SPAIN/ANDALUCIA.png" group-title="AUTONOMICOS",7 ANDALUCIA FHD
 http://adfmedya.space:80/P3T11MQ/XUM8GY7/1029384
-#EXTINF:-1 tvg-id="" tvg-name="ANDALUCIA TV HD" tvg-logo="https://go4.pw/SPAIN/ANDALUCIA.png" group-title="GENERAL",ANDALUCIA TV HD
+#EXTINF:-1 tvg-id="" tvg-name="ANDALUCIA TV HD" tvg-logo="https://go4.pw/SPAIN/ANDALUCIA.png" group-title="AUTONOMICOS",ANDALUCIA TV HD
 http://adfmedya.space:80/P3T11MQ/XUM8GY7/1029367
-#EXTINF:-1 tvg-id="tvgalicia.es" tvg-name="TV GALICIA FHD" tvg-logo="https://go4.pw/SPAIN/TVGALICIA.png" group-title="GENERAL",TV GALICIA FHD
+#EXTINF:-1 tvg-id="tvgalicia.es" tvg-name="TV GALICIA FHD" tvg-logo="https://go4.pw/SPAIN/TVGALICIA.png" group-title="AUTONOMICOS",TV GALICIA FHD
 http://adfmedya.space:80/P3T11MQ/XUM8GY7/975884
-#EXTINF:-1 tvg-id="tvgalicia.es" tvg-name="TV GALICIA HEVC" tvg-logo="https://go4.pw/SPAIN/TVGALICIA.png" group-title="GENERAL",TV GALICIA HEVC
+#EXTINF:-1 tvg-id="tvgalicia.es" tvg-name="TV GALICIA HEVC" tvg-logo="https://go4.pw/SPAIN/TVGALICIA.png" group-title="AUTONOMICOS",TV GALICIA HEVC
 http://adfmedya.space:80/P3T11MQ/XUM8GY7/363628
-#EXTINF:-1 tvg-id="tvgalicia.es" tvg-name="TV GALICIA HD" tvg-logo="https://go4.pw/SPAIN/TVGALICIA.png" group-title="GENERAL",TV GALICIA HD
+#EXTINF:-1 tvg-id="tvgalicia.es" tvg-name="TV GALICIA HD" tvg-logo="https://go4.pw/SPAIN/TVGALICIA.png" group-title="AUTONOMICOS",TV GALICIA HD
 http://adfmedya.space:80/P3T11MQ/XUM8GY7/499925
-#EXTINF:-1 tvg-id="" tvg-name="PTV MALAGA FHD" tvg-logo="https://go4.pw/SPAIN/MALAGA.png" group-title="GENERAL",PTV MALAGA FHD
+#EXTINF:-1 tvg-id="" tvg-name="PTV MALAGA FHD" tvg-logo="https://go4.pw/SPAIN/MALAGA.png" group-title="AUTONOMICOS",PTV MALAGA FHD
 http://adfmedya.space:80/P3T11MQ/XUM8GY7/975890
-#EXTINF:-1 tvg-id="telemadrid.es" tvg-name="TELEMADRID HD" tvg-logo="https://go4.pw/EUROPE/POLONIA/TELEMADRID.png" group-title="GENERAL",TELEMADRID HD
+#EXTINF:-1 tvg-id="telemadrid.es" tvg-name="TELEMADRID HD" tvg-logo="https://go4.pw/EUROPE/POLONIA/TELEMADRID.png" group-title="AUTONOMICOS",TELEMADRID HD
 http://adfmedya.space:80/P3T11MQ/XUM8GY7/330538
-#EXTINF:-1 tvg-id="tveinteu.es" tvg-name="TVE INTERNACIONAL HD" tvg-logo="https://go4.pw/EUROPE/SPAIN/TVEINTERNACIONAL.png" group-title="GENERAL",TVE INTERNACIONAL HD
+#EXTINF:-1 tvg-id="tveinteu.es" tvg-name="TVE INTERNACIONAL HD" tvg-logo="https://go4.pw/EUROPE/SPAIN/TVEINTERNACIONAL.png" group-title="TDT",TVE INTERNACIONAL HD
 http://adfmedya.space:80/P3T11MQ/XUM8GY7/326270
-#EXTINF:-1 tvg-id="tveinteu.es" tvg-name="TVE INTERNACIONAL SD" tvg-logo="https://go4.pw/EUROPE/SPAIN/TVEINTERNACIONAL.png" group-title="GENERAL",TVE INTERNACIONAL SD
+#EXTINF:-1 tvg-id="tveinteu.es" tvg-name="TVE INTERNACIONAL SD" tvg-logo="https://go4.pw/EUROPE/SPAIN/TVEINTERNACIONAL.png" group-title="TDT",TVE INTERNACIONAL SD
 http://adfmedya.space:80/P3T11MQ/XUM8GY7/21359
-#EXTINF:-1 tvg-id="" tvg-name="ONDA CADIZ HD" tvg-logo="https://go4.pw/SPAIN/ONDAC.png" group-title="GENERAL",ONDA CADIZ HD
+#EXTINF:-1 tvg-id="" tvg-name="ONDA CADIZ HD" tvg-logo="https://go4.pw/SPAIN/ONDAC.png" group-title="AUTONOMICOS",ONDA CADIZ HD
 http://adfmedya.space:80/P3T11MQ/XUM8GY7/1027516
-#EXTINF:-1 tvg-id="eltorotv.es" tvg-name="EL TORO TV HD" tvg-logo="https://go4.pw/SPAIN/TORO.png" group-title="GENERAL",EL TORO TV HD
+#EXTINF:-1 tvg-id="eltorotv.es" tvg-name="EL TORO TV HD" tvg-logo="https://go4.pw/SPAIN/TORO.png" group-title="DOCUMENTALES",EL TORO TV HD
 http://adfmedya.space:80/P3T11MQ/XUM8GY7/1053037
-#EXTINF:-1 tvg-id="" tvg-name="M95 MARBELLA SD" tvg-logo="https://go4.pw/SPAIN/m9.png" group-title="GENERAL",M95 MARBELLA SD
+#EXTINF:-1 tvg-id="" tvg-name="M95 MARBELLA SD" tvg-logo="https://go4.pw/SPAIN/m9.png" group-title="AUTONOMICOS",M95 MARBELLA SD
 http://adfmedya.space:80/P3T11MQ/XUM8GY7/1027504
-#EXTINF:-1 tvg-id="" tvg-name="ALTERNATIVA TV SD" tvg-logo="https://go4.pw/SPAIN/ALTERNATIVA.png" group-title="GENERAL",ALTERNATIVA TV SD
+#EXTINF:-1 tvg-id="" tvg-name="ALTERNATIVA TV SD" tvg-logo="https://go4.pw/SPAIN/ALTERNATIVA.png" group-title="AUTONOMICOS",ALTERNATIVA TV SD
 http://adfmedya.space:80/P3T11MQ/XUM8GY7/1027517
-#EXTINF:-1 tvg-id="" tvg-name="TELEARANDA SD" tvg-logo="https://go4.pw/SPAIN/TELEARANDA.png" group-title="GENERAL",TELEARANDA SD
+#EXTINF:-1 tvg-id="" tvg-name="TELEARANDA SD" tvg-logo="https://go4.pw/SPAIN/TELEARANDA.png" group-title="AUTONOMICOS",TELEARANDA SD
 http://adfmedya.space:80/P3T11MQ/XUM8GY7/1027515
-#EXTINF:-1 tvg-id="" tvg-name="INTERCOMARCAL TV" tvg-logo="https://go4.pw/SPAIN/INTERCOMARCAL.png" group-title="GENERAL",INTERCOMARCAL TV
+#EXTINF:-1 tvg-id="" tvg-name="INTERCOMARCAL TV" tvg-logo="https://go4.pw/SPAIN/INTERCOMARCAL.png" group-title="AUTONOMICOS",INTERCOMARCAL TV
 http://adfmedya.space:80/P3T11MQ/XUM8GY7/1027519
-#EXTINF:-1 tvg-id="" tvg-name="7RM" tvg-logo="https://go4.pw//SPAIN/7rm.png" group-title="GENERAL",7RM
+#EXTINF:-1 tvg-id="" tvg-name="7RM" tvg-logo="https://go4.pw//SPAIN/7rm.png" group-title="AUTONOMICOS",7RM
 http://adfmedya.space:80/P3T11MQ/XUM8GY7/1346372
 #EXTINF:-1 tvg-id="" tvg-name="##### ES - DOCUMENTAL #####" tvg-logo="https://go4.pw/EUROPE/SPAIN/SPAIN.png" group-title="DOCUMENTAL",##### ES - DOCUMENTAL #####
 http://adfmedya.space:80/P3T11MQ/XUM8GY7/21286
@@ -1469,41 +1466,41 @@ http://adfmedya.space:80/P3T11MQ/XUM8GY7/288865
 http://adfmedya.space:80/P3T11MQ/XUM8GY7/288866
 #EXTINF:-1 tvg-id="" tvg-name="M. LIGA DE CAMPEONES 12 FHD" tvg-logo="https://go4.pw/SPAIN/LCAMPEON.png" group-title="EVENTOS",M. LIGA DE CAMPEONES 12 FHD
 http://adfmedya.space:80/P3T11MQ/XUM8GY7/288867
-#EXTINF:-1 tvg-id="" tvg-name="RÀDIO BEGUR" tvg-logo="https://go4.pw/EUROPE/SPAIN/SPAIN.png" group-title="EU | ES | RADIO",RÀDIO BEGUR
+#EXTINF:-1 tvg-id="" tvg-name="RÀDIO BEGUR" tvg-logo="https://go4.pw/EUROPE/SPAIN/SPAIN.png" group-title="RADIO",RÀDIO BEGUR
 http://adfmedya.space:80/P3T11MQ/XUM8GY7/655590
-#EXTINF:-1 tvg-id="" tvg-name="RÀDIO VOLTREGÀ" tvg-logo="https://go4.pw/SPAIN/VOLTREGA.png" group-title="EU | ES | RADIO",RÀDIO VOLTREGÀ
+#EXTINF:-1 tvg-id="" tvg-name="RÀDIO VOLTREGÀ" tvg-logo="https://go4.pw/SPAIN/VOLTREGA.png" group-title="RADIO",RÀDIO VOLTREGÀ
 http://adfmedya.space:80/P3T11MQ/XUM8GY7/655554
-#EXTINF:-1 tvg-id="" tvg-name="RÀDIO VILAMAJOR" tvg-logo="https://go4.pw/EUROPE/SPAIN/RÀDIO-VILAMAJOR.png" group-title="EU | ES | RADIO",RÀDIO VILAMAJOR
+#EXTINF:-1 tvg-id="" tvg-name="RÀDIO VILAMAJOR" tvg-logo="https://go4.pw/EUROPE/SPAIN/RÀDIO-VILAMAJOR.png" group-title="RADIO",RÀDIO VILAMAJOR
 http://adfmedya.space:80/P3T11MQ/XUM8GY7/655555
-#EXTINF:-1 tvg-id="" tvg-name="RÀDIO TÀRREGA" tvg-logo="https://go4.pw/EUROPE/SPAIN/RÀDIO-TÀRREGA.png" group-title="EU | ES | RADIO",RÀDIO TÀRREGA
+#EXTINF:-1 tvg-id="" tvg-name="RÀDIO TÀRREGA" tvg-logo="https://go4.pw/EUROPE/SPAIN/RÀDIO-TÀRREGA.png" group-title="RADIO",RÀDIO TÀRREGA
 http://adfmedya.space:80/P3T11MQ/XUM8GY7/655557
-#EXTINF:-1 tvg-id="" tvg-name="RÀDIO RÀPITA" tvg-logo="https://go4.pw/SPAIN/PAPITA.png" group-title="EU | ES | RADIO",RÀDIO RÀPITA
+#EXTINF:-1 tvg-id="" tvg-name="RÀDIO RÀPITA" tvg-logo="https://go4.pw/SPAIN/PAPITA.png" group-title="RADIO",RÀDIO RÀPITA
 http://adfmedya.space:80/P3T11MQ/XUM8GY7/655565
-#EXTINF:-1 tvg-id="" tvg-name="RÀDIO PUIG-REIG" tvg-logo="https://go4.pw/SPAIN/PUIG.png" group-title="EU | ES | RADIO",RÀDIO PUIG-REIG
+#EXTINF:-1 tvg-id="" tvg-name="RÀDIO PUIG-REIG" tvg-logo="https://go4.pw/SPAIN/PUIG.png" group-title="RADIO",RÀDIO PUIG-REIG
 http://adfmedya.space:80/P3T11MQ/XUM8GY7/655567
-#EXTINF:-1 tvg-id="" tvg-name="RÀDIO PALAFRUGELL" tvg-logo="https://go4.pw/SPAIN/arr.png" group-title="EU | ES | RADIO",RÀDIO PALAFRUGELL
+#EXTINF:-1 tvg-id="" tvg-name="RÀDIO PALAFRUGELL" tvg-logo="https://go4.pw/SPAIN/arr.png" group-title="RADIO",RÀDIO PALAFRUGELL
 http://adfmedya.space:80/P3T11MQ/XUM8GY7/655572
-#EXTINF:-1 tvg-id="" tvg-name="RADIO OLOT" tvg-logo="https://go4.pw/SPAIN/OLOT.png" group-title="EU | ES | RADIO",RADIO OLOT
+#EXTINF:-1 tvg-id="" tvg-name="RADIO OLOT" tvg-logo="https://go4.pw/SPAIN/OLOT.png" group-title="RADIO",RADIO OLOT
 http://adfmedya.space:80/P3T11MQ/XUM8GY7/655576
-#EXTINF:-1 tvg-id="" tvg-name="RÀDIO BALAGUER" tvg-logo="https://go4.pw/SPAIN/BALAGUER.png" group-title="EU | ES | RADIO",RÀDIO BALAGUER
+#EXTINF:-1 tvg-id="" tvg-name="RÀDIO BALAGUER" tvg-logo="https://go4.pw/SPAIN/BALAGUER.png" group-title="RADIO",RÀDIO BALAGUER
 http://adfmedya.space:80/P3T11MQ/XUM8GY7/655591
-#EXTINF:-1 tvg-id="" tvg-name="RÀDIO ARRELS / FLASH" tvg-logo="https://go4.pw/SPAIN/ARRELS.png" group-title="EU | ES | RADIO",RÀDIO ARRELS / FLASH
+#EXTINF:-1 tvg-id="" tvg-name="RÀDIO ARRELS / FLASH" tvg-logo="https://go4.pw/SPAIN/ARRELS.png" group-title="RADIO",RÀDIO ARRELS / FLASH
 http://adfmedya.space:80/P3T11MQ/XUM8GY7/655593
-#EXTINF:-1 tvg-id="" tvg-name="RÀDIO ARENYS DE MAR" tvg-logo="https://go4.pw/SPAIN/ARENYS.png" group-title="EU | ES | RADIO",RÀDIO ARENYS DE MAR
+#EXTINF:-1 tvg-id="" tvg-name="RÀDIO ARENYS DE MAR" tvg-logo="https://go4.pw/SPAIN/ARENYS.png" group-title="RADIO",RÀDIO ARENYS DE MAR
 http://adfmedya.space:80/P3T11MQ/XUM8GY7/655595
-#EXTINF:-1 tvg-id="" tvg-name="RÀDIO 90" tvg-logo="https://go4.pw/EUROPE/SPAIN/RÀDIO-90.png" group-title="EU | ES | RADIO",RÀDIO 90
+#EXTINF:-1 tvg-id="" tvg-name="RÀDIO 90" tvg-logo="https://go4.pw/EUROPE/SPAIN/RÀDIO-90.png" group-title="RADIO",RÀDIO 90
 http://adfmedya.space:80/P3T11MQ/XUM8GY7/655596
-#EXTINF:-1 tvg-id="" tvg-name="IB3 RÀDIO" tvg-logo="https://go4.pw/EUROPE/SPAIN/IB3-RÀDIO.png" group-title="EU | ES | RADIO",IB3 RÀDIO
+#EXTINF:-1 tvg-id="" tvg-name="IB3 RÀDIO" tvg-logo="https://go4.pw/EUROPE/SPAIN/IB3-RÀDIO.png" group-title="RADIO",IB3 RÀDIO
 http://adfmedya.space:80/P3T11MQ/XUM8GY7/655598
-#EXTINF:-1 tvg-id="" tvg-name="El 9 FM" tvg-logo="https://go4.pw/SPAIN/9FM.png" group-title="EU | ES | RADIO",El 9 FM
+#EXTINF:-1 tvg-id="" tvg-name="El 9 FM" tvg-logo="https://go4.pw/SPAIN/9FM.png" group-title="RADIO",El 9 FM
 http://adfmedya.space:80/P3T11MQ/XUM8GY7/655546
-#EXTINF:-1 tvg-id="" tvg-name="KISS FM" tvg-logo="http://logo.protv.cc/picons/logos/SPAIN/Kiss-FM.png" group-title="EU | ES | RADIO",KISS FM
+#EXTINF:-1 tvg-id="" tvg-name="KISS FM" tvg-logo="http://logo.protv.cc/picons/logos/SPAIN/Kiss-FM.png" group-title="RADIO",KISS FM
 http://adfmedya.space:80/P3T11MQ/XUM8GY7/655548
-#EXTINF:-1 tvg-id="" tvg-name="PROXIMA FM" tvg-logo="http://logo.protv.cc/picons/logos/SPAIN/Pr%c3%b2xima-fm.png" group-title="EU | ES | RADIO",PROXIMA FM
+#EXTINF:-1 tvg-id="" tvg-name="PROXIMA FM" tvg-logo="http://logo.protv.cc/picons/logos/SPAIN/Pr%c3%b2xima-fm.png" group-title="RADIO",PROXIMA FM
 http://adfmedya.space:80/P3T11MQ/XUM8GY7/655549
-#EXTINF:-1 tvg-id="" tvg-name="XtraFM Costa Brava" tvg-logo="http://logo.protv.cc/picons/logos/SPAIN/XtraFM-Costa-Brava.png" group-title="EU | ES | RADIO",XtraFM Costa Brava
+#EXTINF:-1 tvg-id="" tvg-name="XtraFM Costa Brava" tvg-logo="http://logo.protv.cc/picons/logos/SPAIN/XtraFM-Costa-Brava.png" group-title="RADIO",XtraFM Costa Brava
 http://adfmedya.space:80/P3T11MQ/XUM8GY7/655550
-#EXTINF:-1 tvg-id="" tvg-name="CUGAT RÀDIO EN DIRECTE" tvg-logo="https://go4.pw/SPAIN/DIRECTE.png" group-title="EU | ES | RADIO",CUGAT RÀDIO EN DIRECTE
+#EXTINF:-1 tvg-id="" tvg-name="CUGAT RÀDIO EN DIRECTE" tvg-logo="https://go4.pw/SPAIN/DIRECTE.png" group-title="RADIO",CUGAT RÀDIO EN DIRECTE
 http://adfmedya.space:80/P3T11MQ/XUM8GY7/655599
 #EXTINF:-1 tvg-id="" tvg-name="#### ES - VIX ####" tvg-logo="https://go4.pw/EUROPE/SPAIN/SPAIN.png" group-title="VIX",#### ES - VIX ####
 http://adfmedya.space:80/P3T11MQ/XUM8GY7/655604
